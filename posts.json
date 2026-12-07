@@ -1,6 +1,30 @@
 {
   "posts": [
     {
+      "id": "auto-art-4b7d0d3b",
+      "type": "article",
+      "title": "Graph Memory for Coding Agents, Explained With a Claude Code Plugin",
+      "desc": "[AI] From Towards Data Science",
+      "url": "https://towardsdatascience.com/graph-memory-for-coding-agents-explained-with-a-claude-code-plugin/",
+      "date": "2026-12-07"
+    },
+    {
+      "id": "auto-art-381fc9af",
+      "type": "article",
+      "title": "Co-Locate LLM Inference and Training on Shared GPUs with NVIDIA MPS",
+      "desc": "[AI] From Towards Data Science",
+      "url": "https://towardsdatascience.com/co-locate-llm-inference-and-training-on-shared-gpus-with-nvidia-mps/",
+      "date": "2026-12-06"
+    },
+    {
+      "id": "auto-art-e54ecfe7",
+      "type": "article",
+      "title": "A Practitioner's Guide to 6 Enterprise AI Architecture Patterns",
+      "desc": "[AI] From Towards Data Science",
+      "url": "https://towardsdatascience.com/a-practitioners-guide-to-6-enterprise-ai-architecture-patterns/",
+      "date": "2026-12-06"
+    },
+    {
       "id": "auto-art-b184a903",
       "type": "article",
       "title": "12 Python Libraries You Need to Try by Year End",
@@ -33,6 +57,14 @@
       "date": "2026-12-04"
     },
     {
+      "id": "auto-art-5e925e05",
+      "type": "article",
+      "title": "What’s new with Google Data Cloud",
+      "desc": "[Skills] From Google Cloud",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTHdVeXdjY2RRVHJGSWhFZnJKZ1JaSWFPUTVJWjVlT0pwZEE0ei1tbE1odm5VbHREcnVDUmJOYTc1elc5eXZkaC0wVE1keTlYLVg4bEs0Rk1OOWswN1QtVEVOeG5QdEc3aU9aMm5IUjYxai11QTI0N0lwUG90bHBQLTYyVDJXd2ZVaG9vQ3R4WQ?oc=5",
+      "date": "2026-12-04"
+    },
+    {
       "id": "auto-art-3af7789d",
       "type": "article",
       "title": "10 AI DevTools You’ll Wish You Discovered Earlier",
@@ -54,14 +86,6 @@
       "title": "Understanding AI Governance: Frameworks, Principles, and Best Practices",
       "desc": "[AI] From Analytics Vidhya",
       "url": "https://www.analyticsvidhya.com/blog/2026/12/understanding-ai-governance-frameworks-principles/",
-      "date": "2026-12-02"
-    },
-    {
-      "id": "auto-art-6cf47675",
-      "type": "article",
-      "title": "A More Accurate AI Video Detector Missed Twice as Many Audio Fakes",
-      "desc": "[AI] From Towards Data Science",
-      "url": "https://towardsdatascience.com/a-more-accurate-ai-video-detector-missed-twice-as-many-audio-fakes/",
       "date": "2026-12-02"
     },
     {
@@ -95,30 +119,6 @@
       "desc": "[Job Market] From Coursera",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPd3MzQ1RkRndYNzk0YWhWUVdsSUxFU0U1YU0yWVBJZjJBUU5Pc255ek4yb2FYRkpXbDlacUNwbWU2NFhqZy1ES2dtX3E0WmlBUWwxcnRVUzFnTjU0MHpNVGx0SWREZVFVN3BVY1l2VXcyWllkeXc1cHJsX1JGWU1rODd3Vml2OFU?oc=5",
       "date": "2026-11-30"
-    },
-    {
-      "id": "auto-art-aabe2585",
-      "type": "article",
-      "title": "6 Highly Desirable AI Skills for 2027",
-      "desc": "[AI] From Coursera",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBnNGZOVWFGVmhhMmVRSGh3V1doZmh2TlBlZ3NqWU9VUTkwWUdOWFVDNVZ1VGVYbjQ3QTVoRTJsd3JCbXJZcTJXQkdiazVnRTlxZTJTWXRQLTFZdw?oc=5",
-      "date": "2026-11-30"
-    },
-    {
-      "id": "auto-art-99120623",
-      "type": "article",
-      "title": "How to Test LLM State Tracking With a StateBench-Style Deployment Log",
-      "desc": "[AI] From Towards Data Science",
-      "url": "https://towardsdatascience.com/how-to-test-llm-state-tracking-with-a-statebench-style-deployment-log/",
-      "date": "2026-11-28"
-    },
-    {
-      "id": "auto-art-4742808b",
-      "type": "article",
-      "title": "Speculative Decoding Makes Tool Calls Faster. Agents Need a Cache.",
-      "desc": "[AI] From Towards Data Science",
-      "url": "https://towardsdatascience.com/speculative-decoding-makes-tool-calls-faster-agents-need-a-cache/",
-      "date": "2026-11-27"
     },
     {
       "id": "py1",
