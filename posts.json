@@ -1,6 +1,54 @@
 {
   "posts": [
     {
+      "id": "auto-art-5141007c",
+      "type": "article",
+      "title": "Running a Sandboxed Coding Agent: A Practical Guide",
+      "desc": "[AI] From KDnuggets",
+      "url": "https://www.kdnuggets.com/running-a-sandboxed-coding-agent-a-practical-guide",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "auto-art-fa9ec446",
+      "type": "article",
+      "title": "How to Deploy a Docker Data Science App on AWS Fargate",
+      "desc": "[Skills] From Towards Data Science",
+      "url": "https://towardsdatascience.com/how-to-deploy-a-docker-data-science-app-on-aws-fargate/",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "auto-art-de36ab6e",
+      "type": "article",
+      "title": "5 Science Projects You Can Run with AI Agents",
+      "desc": "[AI] From KDnuggets",
+      "url": "https://www.kdnuggets.com/5-science-projects-you-can-run-with-ai-agents",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "auto-art-82227f40",
+      "type": "article",
+      "title": "10 AI Research Papers That Shaped Modern AI",
+      "desc": "[AI] From Analytics Vidhya",
+      "url": "https://www.analyticsvidhya.com/blog/2026/12/ai-research-papers-shaped-modern-ai/",
+      "date": "2026-12-09"
+    },
+    {
+      "id": "auto-art-660e49f1",
+      "type": "article",
+      "title": "Getting Started with the Gemini 4 Carbon API: A Practical Python Tutorial",
+      "desc": "[AI] From KDnuggets",
+      "url": "https://www.kdnuggets.com/getting-started-with-the-gemini-4-carbon-api-a-practical-python-tutorial",
+      "date": "2026-12-08"
+    },
+    {
+      "id": "auto-art-c83978e7",
+      "type": "article",
+      "title": "Federated Learning for Generative AI, Explained",
+      "desc": "[AI] From Towards Data Science",
+      "url": "https://towardsdatascience.com/federated-learning-for-generative-ai-explained/",
+      "date": "2026-12-08"
+    },
+    {
       "id": "auto-art-84120204",
       "type": "article",
       "title": "5 Useful Python Scripts to Automate Your LLM Tool-Calling Workflow",
@@ -17,19 +65,19 @@
       "date": "2026-12-08"
     },
     {
-      "id": "auto-art-e4c7ec9b",
-      "type": "article",
-      "title": "Scrape Images, PDFs, and Videos with Python in 2 Lines",
-      "desc": "[Skills] From KDnuggets",
-      "url": "https://www.kdnuggets.com/scrape-images-pdfs-and-videos-with-python-in-2-lines",
-      "date": "2026-12-07"
-    },
-    {
       "id": "auto-art-4b7d0d3b",
       "type": "article",
       "title": "Graph Memory for Coding Agents, Explained With a Claude Code Plugin",
       "desc": "[AI] From Towards Data Science",
       "url": "https://towardsdatascience.com/graph-memory-for-coding-agents-explained-with-a-claude-code-plugin/",
+      "date": "2026-12-07"
+    },
+    {
+      "id": "auto-art-8be0ace7",
+      "type": "article",
+      "title": "NCERT Data Analyst Recruitment 2026: Walk-in",
+      "desc": "[Job Market] From FreeJobAlert.Com",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPc29uY0Vpc1ZtdlVuU1lIVGhoUDVrTUxpeUc3LWMtc2ZqRVVGX1FJLWRlRURuYlFpalRpZkVSRFNCMWdIWURWdlAxZGNFWWZoWXJuWG1TUFB2bDE5b1F1Y1FNcVNPVktxVmpNTS1aVGxlczFPRVVOWlBVYWhKSGU5OFo2NkxONXZz?oc=5",
       "date": "2026-12-07"
     },
     {
@@ -39,30 +87,6 @@
       "desc": "[AI] From Towards Data Science",
       "url": "https://towardsdatascience.com/co-locate-llm-inference-and-training-on-shared-gpus-with-nvidia-mps/",
       "date": "2026-12-06"
-    },
-    {
-      "id": "auto-art-e54ecfe7",
-      "type": "article",
-      "title": "A Practitioner's Guide to 6 Enterprise AI Architecture Patterns",
-      "desc": "[AI] From Towards Data Science",
-      "url": "https://towardsdatascience.com/a-practitioners-guide-to-6-enterprise-ai-architecture-patterns/",
-      "date": "2026-12-06"
-    },
-    {
-      "id": "auto-art-b184a903",
-      "type": "article",
-      "title": "12 Python Libraries You Need to Try by Year End",
-      "desc": "[Skills] From KDnuggets",
-      "url": "https://www.kdnuggets.com/12-python-libraries-you-need-to-try-by-year-end",
-      "date": "2026-12-05"
-    },
-    {
-      "id": "auto-art-231e4bd9",
-      "type": "article",
-      "title": "Forget LLMs: Next-Concept Modeling Could Change AI Forever",
-      "desc": "[AI] From KDnuggets",
-      "url": "https://www.kdnuggets.com/forget-llms-next-concept-modeling-could-change-ai-forever",
-      "date": "2026-12-04"
     },
     {
       "id": "auto-art-3e3fb43f",
@@ -81,14 +105,6 @@
       "date": "2026-12-04"
     },
     {
-      "id": "auto-art-f9a15e2c",
-      "type": "article",
-      "title": "AI Agent Memory Explained: Trimming vs. Summarization With the OpenAI API",
-      "desc": "[AI] From Towards Data Science",
-      "url": "https://towardsdatascience.com/ai-agent-memory-explained-trimming-vs-summarization-with-the-openai-api/",
-      "date": "2026-12-03"
-    },
-    {
       "id": "auto-art-d4446320",
       "type": "article",
       "title": "Understanding AI Governance: Frameworks, Principles, and Best Practices",
@@ -103,22 +119,6 @@
       "desc": "[Skills] From Coursera",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1YaDY2NVY1VVhMa1B2R0lJandCT1VScFJJTzkyU1RwNHlvcVpXT3VjOFJ2V1hYX2gxS19VZ2EtbWpVZnpvRHNxMGtnOFdIMXdCZTM4Ql81bW9sSzVlTjNLbzNvZjFoQQ?oc=5",
       "date": "2026-12-02"
-    },
-    {
-      "id": "auto-art-6f578c5b",
-      "type": "article",
-      "title": "Top 10 Open-Weight LLM Architectures of 2026",
-      "desc": "[AI] From Analytics Vidhya",
-      "url": "https://www.analyticsvidhya.com/blog/2026/12/open-weight-llm-architectures/",
-      "date": "2026-12-01"
-    },
-    {
-      "id": "auto-art-11757ed5",
-      "type": "article",
-      "title": "7 In-Demand Data Analyst Skills to Get You Hired in 2027",
-      "desc": "[Skills] From Coursera",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbktleDRXNm1LSUFSX1kyQXc3U0ZVMFIzdlNjSFVFOGN3dDVldy1weENIUGJ4TThnVi03dFNBOW1IX1g2YTBxZk0wSmZzcUJyVlRpOUZ0S3lSM2xLUktJNk0yYTdMQUsxYlpuSDdRcU5oN3pnOF9QUU5oNmJmSmUtTDdDTDFfZw?oc=5",
-      "date": "2026-11-30"
     },
     {
       "id": "py1",
