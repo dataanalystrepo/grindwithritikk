@@ -1,27 +1,11 @@
 {
   "posts": [
     {
-      "id": "auto-art-2b3ae391",
-      "type": "article",
-      "title": "Benchmarking Small Local LLMs for Text Classification with Scikit-Ollama",
-      "desc": "[AI] From KDnuggets",
-      "url": "https://www.kdnuggets.com/benchmarking-small-local-llms-for-text-classification-with-scikit-ollama",
-      "date": "2026-12-10"
-    },
-    {
       "id": "auto-art-8807a501",
       "type": "article",
       "title": "AI Is Changing Data Analyst Jobs. Here's How Professionals Can Future-Proof Their Careers",
       "desc": "[Job Market] From Firstpost",
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOYVFsbUloRG1rOW5YUkZ4V2dGMVk3NHpXUHdleXFxeEpyVWt1YnNqd3JkR091RDBZRTNYOFZ0Y1lOZzZHUHlxSnByR3VCRHVDRGduM3o0dWVhOU1veW83MVVvNENXRVh4WWc1akZoY2hDcmlsVnVxS29rZm5SZFJXWDEyanJpZlJ0QzJTUmdLc012eFZmejh3NWJubF9tN2loZTJaUXJUTHBmb2RNSFMwbnB4WkpkSUdoVmZ6azNwYW1aTE55aEZCcHpSdzBZWWZZSDRreHZfcnFJVy1MbUHSAd4BQVVfeXFMTmFRbG1JaERtazluWFJGeFdnRjFZNzR6V1B3ZXlxcXhKclVrdWJzandyZEdPdUQwWUUzWDhWdGNZTmc2R1B5cUpwckd1QkR1Q0RnbjN6NHVlYTlNb3lvNzFVbzRDV0VYeFlnNWpGaGNoQ3JpbFZ1cUtva2ZuUmRSV1gxMmpyaWZSdEMyU1JnS3NNdnhWZno4dzVibmxfbTdpaGUyWlFyVExwZm9kTUhTMG5weFpKZElHaFZmemszcGFtWkxOeWhGQnB6UncwWVlmWUg0a3h2X3JxSVctTG1B?oc=5",
-      "date": "2026-12-10"
-    },
-    {
-      "id": "auto-art-633d945c",
-      "type": "article",
-      "title": "7 Real-Time AI Models for Natural Voice Conversations",
-      "desc": "[AI] From KDnuggets",
-      "url": "https://www.kdnuggets.com/7-real-time-ai-models-for-natural-voice-conversations",
       "date": "2026-12-10"
     },
     {
@@ -33,27 +17,11 @@
       "date": "2026-12-10"
     },
     {
-      "id": "auto-art-5141007c",
-      "type": "article",
-      "title": "Running a Sandboxed Coding Agent: A Practical Guide",
-      "desc": "[AI] From KDnuggets",
-      "url": "https://www.kdnuggets.com/running-a-sandboxed-coding-agent-a-practical-guide",
-      "date": "2026-12-09"
-    },
-    {
       "id": "auto-art-fa9ec446",
       "type": "article",
       "title": "How to Deploy a Docker Data Science App on AWS Fargate",
       "desc": "[Skills] From Towards Data Science",
       "url": "https://towardsdatascience.com/how-to-deploy-a-docker-data-science-app-on-aws-fargate/",
-      "date": "2026-12-09"
-    },
-    {
-      "id": "auto-art-de36ab6e",
-      "type": "article",
-      "title": "5 Science Projects You Can Run with AI Agents",
-      "desc": "[AI] From KDnuggets",
-      "url": "https://www.kdnuggets.com/5-science-projects-you-can-run-with-ai-agents",
       "date": "2026-12-09"
     },
     {
@@ -119,6 +87,38 @@
       "desc": "[Skills] From Coursera",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1YaDY2NVY1VVhMa1B2R0lJandCT1VScFJJTzkyU1RwNHlvcVpXT3VjOFJ2V1hYX2gxS19VZ2EtbWpVZnpvRHNxMGtnOFdIMXdCZTM4Ql81bW9sSzVlTjNLbzNvZjFoQQ?oc=5",
       "date": "2026-12-02"
+    },
+    {
+      "id": "auto-art-11757ed5",
+      "type": "article",
+      "title": "7 In-Demand Data Analyst Skills to Get You Hired in 2027",
+      "desc": "[Skills] From Coursera",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbktleDRXNm1LSUFSX1kyQXc3U0ZVMFIzdlNjSFVFOGN3dDVldy1weENIUGJ4TThnVi03dFNBOW1IX1g2YTBxZk0wSmZzcUJyVlRpOUZ0S3lSM2xLUktJNk0yYTdMQUsxYlpuSDdRcU5oN3pnOF9QUU5oNmJmSmUtTDdDTDFfZw?oc=5",
+      "date": "2026-11-30"
+    },
+    {
+      "id": "auto-art-eb10b629",
+      "type": "article",
+      "title": "How Much Do Data Analysts Make? 2027 Salary Guide",
+      "desc": "[Job Market] From Coursera",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPd3MzQ1RkRndYNzk0YWhWUVdsSUxFU0U1YU0yWVBJZjJBUU5Pc255ek4yb2FYRkpXbDlacUNwbWU2NFhqZy1ES2dtX3E0WmlBUWwxcnRVUzFnTjU0MHpNVGx0SWREZVFVN3BVY1l2VXcyWllkeXc1cHJsX1JGWU1rODd3Vml2OFU?oc=5",
+      "date": "2026-11-30"
+    },
+    {
+      "id": "auto-art-1378dd80",
+      "type": "article",
+      "title": "MBA Salary in India: A 2027 Guide",
+      "desc": "[Job Market] From Coursera",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5qQzZnQVJKN1lzaHlfWTl1VkVkNE9tR3IxOFBvbWEzMmtUUXY5YVhJUm9vd3IwTWF4VkFiek54NmVRY21ldV9DbGpXTm1tTnpPZWRaajg0Zjd3ZVN5bGx3bjhPcnZvQXc?oc=5",
+      "date": "2026-11-30"
+    },
+    {
+      "id": "auto-art-c68443a8",
+      "type": "article",
+      "title": "Highest Paying Tech Jobs in 2027: Best Paying Roles in Tech",
+      "desc": "[Job Market] From Simplilearn.com",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9zd0FuU2VqVnl3SzNpNHUycUFCTGpyQmNCZms0TktvdHdMNU1EQnhpSWVFM0lWYVpXSU42Ul9rTDFzUWlxd05JaWVhaGxCQ0l6UzZaT0xpNVlGbjZHNDYzemFvUkw3Q1RpaVNnMg?oc=5",
+      "date": "2026-11-24"
     },
     {
       "id": "py1",
