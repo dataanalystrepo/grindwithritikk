@@ -1,6 +1,30 @@
 {
   "posts": [
     {
+      "id": "auto-art-f40bbd98",
+      "type": "article",
+      "title": "7 Reasons Big Tech Is Buying AI Agent Security Startups",
+      "desc": "[AI] From Analytics Vidhya",
+      "url": "https://www.analyticsvidhya.com/blog/2026/12/ai-agent-security-acquisition-boom/",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "auto-art-964489cd",
+      "type": "article",
+      "title": "I Tested 40 Translation Systems. Local LLMs Kept Up Until the Hard Cases",
+      "desc": "[AI] From Towards Data Science",
+      "url": "https://towardsdatascience.com/i-tested-40-translation-systems-local-llms-kept-up-until-the-hard-cases/",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "auto-art-15371fe7",
+      "type": "article",
+      "title": "Top 10 Free Courses to Master Agentic AI",
+      "desc": "[AI] From Analytics Vidhya",
+      "url": "https://www.analyticsvidhya.com/blog/2026/12/free-agentic-ai-courses/",
+      "date": "2026-12-11"
+    },
+    {
       "id": "auto-art-8807a501",
       "type": "article",
       "title": "AI Is Changing Data Analyst Jobs. Here's How Professionals Can Future-Proof Their Careers",
@@ -47,38 +71,6 @@
       "desc": "[AI] From Analytics Vidhya",
       "url": "https://www.analyticsvidhya.com/blog/2026/12/model-abliteration-explained/",
       "date": "2026-12-08"
-    },
-    {
-      "id": "auto-art-4b7d0d3b",
-      "type": "article",
-      "title": "Graph Memory for Coding Agents, Explained With a Claude Code Plugin",
-      "desc": "[AI] From Towards Data Science",
-      "url": "https://towardsdatascience.com/graph-memory-for-coding-agents-explained-with-a-claude-code-plugin/",
-      "date": "2026-12-07"
-    },
-    {
-      "id": "auto-art-3e3fb43f",
-      "type": "article",
-      "title": "Can AI Break Encryption? Anthropic’s Post-Quantum Research Explained",
-      "desc": "[AI] From Analytics Vidhya",
-      "url": "https://www.analyticsvidhya.com/blog/2026/12/can-ai-break-encryption/",
-      "date": "2026-12-04"
-    },
-    {
-      "id": "auto-art-5e925e05",
-      "type": "article",
-      "title": "What’s new with Google Data Cloud",
-      "desc": "[Skills] From Google Cloud",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTHdVeXdjY2RRVHJGSWhFZnJKZ1JaSWFPUTVJWjVlT0pwZEE0ei1tbE1odm5VbHREcnVDUmJOYTc1elc5eXZkaC0wVE1keTlYLVg4bEs0Rk1OOWswN1QtVEVOeG5QdEc3aU9aMm5IUjYxai11QTI0N0lwUG90bHBQLTYyVDJXd2ZVaG9vQ3R4WQ?oc=5",
-      "date": "2026-12-04"
-    },
-    {
-      "id": "auto-art-d4446320",
-      "type": "article",
-      "title": "Understanding AI Governance: Frameworks, Principles, and Best Practices",
-      "desc": "[AI] From Analytics Vidhya",
-      "url": "https://www.analyticsvidhya.com/blog/2026/12/understanding-ai-governance-frameworks-principles/",
-      "date": "2026-12-02"
     },
     {
       "id": "auto-art-2e1a1b9f",
