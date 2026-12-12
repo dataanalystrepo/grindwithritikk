@@ -1,6 +1,30 @@
 {
   "posts": [
     {
+      "id": "auto-art-9c4d89df",
+      "type": "article",
+      "title": "10 Skills, Plugins, and MCP Servers to Supercharge Claude Code",
+      "desc": "[AI] From KDnuggets",
+      "url": "https://www.kdnuggets.com/10-skills-plugins-and-mcp-servers-to-supercharge-claude-code",
+      "date": "2026-12-12"
+    },
+    {
+      "id": "auto-art-a75b1476",
+      "type": "article",
+      "title": "Can AI Pass a Data Science Interview but Fail the Actual Job?",
+      "desc": "[Job Market] From KDnuggets",
+      "url": "https://www.kdnuggets.com/can-ai-pass-a-data-science-interview-but-fail-the-actual-job",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "auto-art-7d675bf9",
+      "type": "article",
+      "title": "See Inside an LLM: Visualize Mixture-of-Experts Routing with Python",
+      "desc": "[AI] From KDnuggets",
+      "url": "https://www.kdnuggets.com/see-inside-an-llm-visualize-mixture-of-experts-routing-with-python",
+      "date": "2026-12-11"
+    },
+    {
       "id": "auto-art-f40bbd98",
       "type": "article",
       "title": "7 Reasons Big Tech Is Buying AI Agent Security Startups",
@@ -23,6 +47,14 @@
       "desc": "[AI] From Analytics Vidhya",
       "url": "https://www.analyticsvidhya.com/blog/2026/12/free-agentic-ai-courses/",
       "date": "2026-12-11"
+    },
+    {
+      "id": "auto-art-2b3ae391",
+      "type": "article",
+      "title": "Benchmarking Small Local LLMs for Text Classification with Scikit-Ollama",
+      "desc": "[AI] From KDnuggets",
+      "url": "https://www.kdnuggets.com/benchmarking-small-local-llms-for-text-classification-with-scikit-ollama",
+      "date": "2026-12-10"
     },
     {
       "id": "auto-art-8807a501",
@@ -87,30 +119,6 @@
       "desc": "[Skills] From Coursera",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbktleDRXNm1LSUFSX1kyQXc3U0ZVMFIzdlNjSFVFOGN3dDVldy1weENIUGJ4TThnVi03dFNBOW1IX1g2YTBxZk0wSmZzcUJyVlRpOUZ0S3lSM2xLUktJNk0yYTdMQUsxYlpuSDdRcU5oN3pnOF9QUU5oNmJmSmUtTDdDTDFfZw?oc=5",
       "date": "2026-11-30"
-    },
-    {
-      "id": "auto-art-eb10b629",
-      "type": "article",
-      "title": "How Much Do Data Analysts Make? 2027 Salary Guide",
-      "desc": "[Job Market] From Coursera",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPd3MzQ1RkRndYNzk0YWhWUVdsSUxFU0U1YU0yWVBJZjJBUU5Pc255ek4yb2FYRkpXbDlacUNwbWU2NFhqZy1ES2dtX3E0WmlBUWwxcnRVUzFnTjU0MHpNVGx0SWREZVFVN3BVY1l2VXcyWllkeXc1cHJsX1JGWU1rODd3Vml2OFU?oc=5",
-      "date": "2026-11-30"
-    },
-    {
-      "id": "auto-art-1378dd80",
-      "type": "article",
-      "title": "MBA Salary in India: A 2027 Guide",
-      "desc": "[Job Market] From Coursera",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5qQzZnQVJKN1lzaHlfWTl1VkVkNE9tR3IxOFBvbWEzMmtUUXY5YVhJUm9vd3IwTWF4VkFiek54NmVRY21ldV9DbGpXTm1tTnpPZWRaajg0Zjd3ZVN5bGx3bjhPcnZvQXc?oc=5",
-      "date": "2026-11-30"
-    },
-    {
-      "id": "auto-art-c68443a8",
-      "type": "article",
-      "title": "Highest Paying Tech Jobs in 2027: Best Paying Roles in Tech",
-      "desc": "[Job Market] From Simplilearn.com",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9zd0FuU2VqVnl3SzNpNHUycUFCTGpyQmNCZms0TktvdHdMNU1EQnhpSWVFM0lWYVpXSU42Ul9rTDFzUWlxd05JaWVhaGxCQ0l6UzZaT0xpNVlGbjZHNDYzemFvUkw3Q1RpaVNnMg?oc=5",
-      "date": "2026-11-24"
     },
     {
       "id": "py1",
