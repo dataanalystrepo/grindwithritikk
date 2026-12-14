@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "auto-art-f941f013",
+      "type": "article",
+      "title": "5 Self-Hosted AI Agents You Can Run on Free Tiers",
+      "desc": "[AI] From KDnuggets",
+      "url": "https://www.kdnuggets.com/5-self-hosted-ai-agents-you-can-run-on-free-tiers",
+      "date": "2026-12-14"
+    },
+    {
+      "id": "auto-art-16799add",
+      "type": "article",
+      "title": "Turn Company Knowledge Into an AI Advantage With a 5-Level Expertise Layer",
+      "desc": "[AI] From Towards Data Science",
+      "url": "https://towardsdatascience.com/turn-company-knowledge-into-an-ai-advantage-with-a-5-level-expertise-layer/",
+      "date": "2026-12-14"
+    },
+    {
       "id": "auto-art-2b249ba8",
       "type": "article",
       "title": "I Simulated a 1% AI Detector. 97.8% of Repeat False Flags Hit 12% of Writers",
@@ -57,14 +73,6 @@
       "date": "2026-12-11"
     },
     {
-      "id": "auto-art-2b3ae391",
-      "type": "article",
-      "title": "Benchmarking Small Local LLMs for Text Classification with Scikit-Ollama",
-      "desc": "[AI] From KDnuggets",
-      "url": "https://www.kdnuggets.com/benchmarking-small-local-llms-for-text-classification-with-scikit-ollama",
-      "date": "2026-12-10"
-    },
-    {
       "id": "auto-art-8807a501",
       "type": "article",
       "title": "AI Is Changing Data Analyst Jobs. Here's How Professionals Can Future-Proof Their Careers",
@@ -79,14 +87,6 @@
       "desc": "[AI] From Towards Data Science",
       "url": "https://towardsdatascience.com/ai-agent-harness-failures-8-silent-bugs-and-the-code-that-fixed-them/",
       "date": "2026-12-10"
-    },
-    {
-      "id": "auto-art-fa9ec446",
-      "type": "article",
-      "title": "How to Deploy a Docker Data Science App on AWS Fargate",
-      "desc": "[Skills] From Towards Data Science",
-      "url": "https://towardsdatascience.com/how-to-deploy-a-docker-data-science-app-on-aws-fargate/",
-      "date": "2026-12-09"
     },
     {
       "id": "auto-art-82227f40",
@@ -105,20 +105,20 @@
       "date": "2026-12-08"
     },
     {
+      "id": "auto-art-8be0ace7",
+      "type": "article",
+      "title": "NCERT Data Analyst Recruitment 2026: Walk-in",
+      "desc": "[Job Market] From FreeJobAlert.Com",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPc29uY0Vpc1ZtdlVuU1lIVGhoUDVrTUxpeUc3LWMtc2ZqRVVGX1FJLWRlRURuYlFpalRpZkVSRFNCMWdIWURWdlAxZGNFWWZoWXJuWG1TUFB2bDE5b1F1Y1FNcVNPVktxVmpNTS1aVGxlczFPRVVOWlBVYWhKSGU5OFo2NkxONXZz?oc=5",
+      "date": "2026-12-07"
+    },
+    {
       "id": "auto-art-2e1a1b9f",
       "type": "article",
       "title": "SQL Learning Roadmap: Skills, Courses and Topics (2027)",
       "desc": "[Skills] From Coursera",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1YaDY2NVY1VVhMa1B2R0lJandCT1VScFJJTzkyU1RwNHlvcVpXT3VjOFJ2V1hYX2gxS19VZ2EtbWpVZnpvRHNxMGtnOFdIMXdCZTM4Ql81bW9sSzVlTjNLbzNvZjFoQQ?oc=5",
       "date": "2026-12-02"
-    },
-    {
-      "id": "auto-art-11757ed5",
-      "type": "article",
-      "title": "7 In-Demand Data Analyst Skills to Get You Hired in 2027",
-      "desc": "[Skills] From Coursera",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbktleDRXNm1LSUFSX1kyQXc3U0ZVMFIzdlNjSFVFOGN3dDVldy1weENIUGJ4TThnVi03dFNBOW1IX1g2YTBxZk0wSmZzcUJyVlRpOUZ0S3lSM2xLUktJNk0yYTdMQUsxYlpuSDdRcU5oN3pnOF9QUU5oNmJmSmUtTDdDTDFfZw?oc=5",
-      "date": "2026-11-30"
     },
     {
       "id": "py1",
