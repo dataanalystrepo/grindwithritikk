@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "auto-art-ac580b71",
+      "type": "article",
+      "title": "7 Statistical Concepts Data Scientists Still Get Wrong (And How to Fix Them)",
+      "desc": "[Skills] From KDnuggets",
+      "url": "https://www.kdnuggets.com/7-statistical-concepts-data-scientists-still-get-wrong-and-how-to-fix-them",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "auto-art-4e2d2a64",
+      "type": "article",
+      "title": "Data Science Has Split in Two: 3 Questions to Pick Your Side",
+      "desc": "[Skills] From Towards Data Science",
+      "url": "https://towardsdatascience.com/data-science-has-split-in-two-3-questions-to-pick-your-side/",
+      "date": "2026-12-16"
+    },
+    {
       "id": "auto-art-2e5f8e55",
       "type": "article",
       "title": "Beyond None: Using Sentinel Values in Python the Right Way",
@@ -49,22 +65,6 @@
       "date": "2026-12-14"
     },
     {
-      "id": "auto-art-2b249ba8",
-      "type": "article",
-      "title": "I Simulated a 1% AI Detector. 97.8% of Repeat False Flags Hit 12% of Writers",
-      "desc": "[AI] From Towards Data Science",
-      "url": "https://towardsdatascience.com/i-simulated-a-1-ai-detector-978-of-repeat-false-flags-hit-12-of-writers/",
-      "date": "2026-12-13"
-    },
-    {
-      "id": "auto-art-9c4d89df",
-      "type": "article",
-      "title": "10 Skills, Plugins, and MCP Servers to Supercharge Claude Code",
-      "desc": "[AI] From KDnuggets",
-      "url": "https://www.kdnuggets.com/10-skills-plugins-and-mcp-servers-to-supercharge-claude-code",
-      "date": "2026-12-12"
-    },
-    {
       "id": "auto-art-f40bbd98",
       "type": "article",
       "title": "7 Reasons Big Tech Is Buying AI Agent Security Startups",
@@ -95,30 +95,6 @@
       "desc": "[AI] From Analytics Vidhya",
       "url": "https://www.analyticsvidhya.com/blog/2026/12/model-abliteration-explained/",
       "date": "2026-12-08"
-    },
-    {
-      "id": "auto-art-8be0ace7",
-      "type": "article",
-      "title": "NCERT Data Analyst Recruitment 2026: Walk-in",
-      "desc": "[Job Market] From FreeJobAlert.Com",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPc29uY0Vpc1ZtdlVuU1lIVGhoUDVrTUxpeUc3LWMtc2ZqRVVGX1FJLWRlRURuYlFpalRpZkVSRFNCMWdIWURWdlAxZGNFWWZoWXJuWG1TUFB2bDE5b1F1Y1FNcVNPVktxVmpNTS1aVGxlczFPRVVOWlBVYWhKSGU5OFo2NkxONXZz?oc=5",
-      "date": "2026-12-07"
-    },
-    {
-      "id": "auto-art-2e1a1b9f",
-      "type": "article",
-      "title": "SQL Learning Roadmap: Skills, Courses and Topics (2027)",
-      "desc": "[Skills] From Coursera",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1YaDY2NVY1VVhMa1B2R0lJandCT1VScFJJTzkyU1RwNHlvcVpXT3VjOFJ2V1hYX2gxS19VZ2EtbWpVZnpvRHNxMGtnOFdIMXdCZTM4Ql81bW9sSzVlTjNLbzNvZjFoQQ?oc=5",
-      "date": "2026-12-02"
-    },
-    {
-      "id": "auto-art-11757ed5",
-      "type": "article",
-      "title": "7 In-Demand Data Analyst Skills to Get You Hired in 2027",
-      "desc": "[Skills] From Coursera",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbktleDRXNm1LSUFSX1kyQXc3U0ZVMFIzdlNjSFVFOGN3dDVldy1weENIUGJ4TThnVi03dFNBOW1IX1g2YTBxZk0wSmZzcUJyVlRpOUZ0S3lSM2xLUktJNk0yYTdMQUsxYlpuSDdRcU5oN3pnOF9QUU5oNmJmSmUtTDdDTDFfZw?oc=5",
-      "date": "2026-11-30"
     },
     {
       "id": "py1",
