@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "auto-art-b5c176c3",
+      "type": "article",
+      "title": "NIT Placements 2026-27: Software developer roles down about 50% at some campuses as data analyst hiring rises",
+      "desc": "[Job Market] From Education Times",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOdmpJU2ZXbGFPSEs2cE5ZTmN4ekw4NzdyZFNZRFJrdzczODF5dFJXek1aZjJoYncwRzZMX1VveVo0YjczR01RSy1Qdmk5TGJuZ3BVZVBONzV6Q2ZSbEpFb3FWUGpYbC1MbWxNUGYxdGtWUGZXUHlHaklaVnpSTWZFWS1SdENCSXFZekRaVVBWeGR1Sk1mLXFtWXZYeDVXeGExemtndmI0NklxM2t1N2pKZ1JiR1BSLWlSZU9uYTBBaHZvdnJZaHVNV2VvWnBUb3psWUlPWlVFd0EzZ1QwZFV3VGpVYmhMS1h1YTlyWU5qUHM3ZWZiQUpzVFk4cWtPZ9IBgwJBVV95cUxOclRlTkJndXcyRGJfVklrdDZGRDZySHl4UkdWZ2tqdGxudTBrSkZGZU1yM3lhdENCVFNRQjdLNGozdVlfYUZKYXhTZ2hzMFJpNzRoTnZXc0VNNnhrLUZhYTZJQ1VTcmlKTGRqVmJPSzFpOWFlS0p5NEQybmZ4UGdoWEg0QmdoZFNnQUlNWGtpaEhiT21UU09NeHlVYV9RNXRzenQ0YnNCN09DUG5vMlV4c0lObHYwdy1BNkdkY2dtMDhLYTBoV2U1N2dHSXRJamtURDF4UzJmZmhOVGFOckF3RldKNmxHczBfX1ZWSF91TjhVbnZNZFYwdEQwWHIxYnVsWm1j?oc=5",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "auto-art-45cce750",
+      "type": "article",
+      "title": "5 Practices to Build an AI-Native Team, From RACE Prompts to Governance",
+      "desc": "[AI] From Towards Data Science",
+      "url": "https://towardsdatascience.com/5-practices-to-build-an-ai-native-team-from-race-prompts-to-governance/",
+      "date": "2026-12-16"
+    },
+    {
       "id": "auto-art-ac580b71",
       "type": "article",
       "title": "7 Statistical Concepts Data Scientists Still Get Wrong (And How to Fix Them)",
@@ -57,14 +73,6 @@
       "date": "2026-12-14"
     },
     {
-      "id": "auto-art-16799add",
-      "type": "article",
-      "title": "Turn Company Knowledge Into an AI Advantage With a 5-Level Expertise Layer",
-      "desc": "[AI] From Towards Data Science",
-      "url": "https://towardsdatascience.com/turn-company-knowledge-into-an-ai-advantage-with-a-5-level-expertise-layer/",
-      "date": "2026-12-14"
-    },
-    {
       "id": "auto-art-f40bbd98",
       "type": "article",
       "title": "7 Reasons Big Tech Is Buying AI Agent Security Startups",
@@ -78,6 +86,14 @@
       "title": "Top 10 Free Courses to Master Agentic AI",
       "desc": "[AI] From Analytics Vidhya",
       "url": "https://www.analyticsvidhya.com/blog/2026/12/free-agentic-ai-courses/",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "auto-art-5e925e05",
+      "type": "article",
+      "title": "What’s new with Google Data Cloud",
+      "desc": "[Skills] From Google Cloud",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTHdVeXdjY2RRVHJGSWhFZnJKZ1JaSWFPUTVJWjVlT0pwZEE0ei1tbE1odm5VbHREcnVDUmJOYTc1elc5eXZkaC0wVE1keTlYLVg4bEs0Rk1OOWswN1QtVEVOeG5QdEc3aU9aMm5IUjYxai11QTI0N0lwUG90bHBQLTYyVDJXd2ZVaG9vQ3R4WQ?oc=5",
       "date": "2026-12-11"
     },
     {
@@ -95,6 +111,14 @@
       "desc": "[AI] From Analytics Vidhya",
       "url": "https://www.analyticsvidhya.com/blog/2026/12/model-abliteration-explained/",
       "date": "2026-12-08"
+    },
+    {
+      "id": "auto-art-8be0ace7",
+      "type": "article",
+      "title": "NCERT Data Analyst Recruitment 2026: Walk-in",
+      "desc": "[Job Market] From FreeJobAlert.Com",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPc29uY0Vpc1ZtdlVuU1lIVGhoUDVrTUxpeUc3LWMtc2ZqRVVGX1FJLWRlRURuYlFpalRpZkVSRFNCMWdIWURWdlAxZGNFWWZoWXJuWG1TUFB2bDE5b1F1Y1FNcVNPVktxVmpNTS1aVGxlczFPRVVOWlBVYWhKSGU5OFo2NkxONXZz?oc=5",
+      "date": "2026-12-07"
     },
     {
       "id": "py1",
