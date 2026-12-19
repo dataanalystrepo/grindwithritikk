@@ -1,6 +1,46 @@
 {
   "posts": [
     {
+      "id": "auto-art-3a021988",
+      "type": "article",
+      "title": "Introducing AI SQL Analysis in Oracle Enterprise Manager 24ai",
+      "desc": "[AI] From Oracle Blogs",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcGRFU0phLVhWLUxaT1I5Nm5SVlE1TE1ldEYxTWRqQ2xUdE1Vdmd5RnNhTFE0WF9YY1Y4Ujd2ZjY3TmlYdDhaMFhNemFQYndXQUQ3TXg0Ujl3Q0cyMHd3RmdnNWVGMU51OUZ4RnBtTEZJLWE3UkVVUzR2SThqUzMzV2hYNUN0NTVoMW01amF2Mzk1eXJUSHdwYm1RMEw4a1lIUmc?oc=5",
+      "date": "2026-12-19"
+    },
+    {
+      "id": "auto-art-8ede0faf",
+      "type": "article",
+      "title": "The Data Scientist Who Never Built a Model",
+      "desc": "[Skills] From KDnuggets",
+      "url": "https://www.kdnuggets.com/the-data-scientist-who-never-built-a-model",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "auto-art-6fac3619",
+      "type": "article",
+      "title": "Protecting Your AI Crown Jewels: 3 Defense Principles",
+      "desc": "[AI] From Towards Data Science",
+      "url": "https://towardsdatascience.com/protecting-your-ai-crown-jewels-3-defense-principles/",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "auto-art-3ad82a39",
+      "type": "article",
+      "title": "Cursor vs. GitHub Copilot vs. Windsurf for Data Science: Here’s My Verdict",
+      "desc": "[AI] From KDnuggets",
+      "url": "https://www.kdnuggets.com/cursor-vs-github-copilot-vs-windsurf-for-data-science-heres-my-verdict",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "auto-art-8a9129a7",
+      "type": "article",
+      "title": "Hybrid Text-to-SQL Evaluation: High Accuracy at a Lower Cost than an LLM Judge",
+      "desc": "[AI] From Towards Data Science",
+      "url": "https://towardsdatascience.com/hybrid-text-to-sql-evaluation-high-accuracy-for-lower-cost-than-an-llm-judge/",
+      "date": "2026-12-18"
+    },
+    {
       "id": "auto-art-05a33320",
       "type": "article",
       "title": "Self-Optimizing Inference Engines: What They Are and Why They Matter for AI Agents",
@@ -25,6 +65,14 @@
       "date": "2026-12-17"
     },
     {
+      "id": "auto-art-5e925e05",
+      "type": "article",
+      "title": "What’s new with Google Data Cloud",
+      "desc": "[Skills] From Google Cloud",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTHdVeXdjY2RRVHJGSWhFZnJKZ1JaSWFPUTVJWjVlT0pwZEE0ei1tbE1odm5VbHREcnVDUmJOYTc1elc5eXZkaC0wVE1keTlYLVg4bEs0Rk1OOWswN1QtVEVOeG5QdEc3aU9aMm5IUjYxai11QTI0N0lwUG90bHBQLTYyVDJXd2ZVaG9vQ3R4WQ?oc=5",
+      "date": "2026-12-17"
+    },
+    {
       "id": "auto-art-b5c176c3",
       "type": "article",
       "title": "NIT Placements 2026-27: Software developer roles down about 50% at some campuses as data analyst hiring rises",
@@ -41,36 +89,12 @@
       "date": "2026-12-16"
     },
     {
-      "id": "auto-art-ac580b71",
+      "id": "auto-art-9e2004b8",
       "type": "article",
-      "title": "7 Statistical Concepts Data Scientists Still Get Wrong (And How to Fix Them)",
-      "desc": "[Skills] From KDnuggets",
-      "url": "https://www.kdnuggets.com/7-statistical-concepts-data-scientists-still-get-wrong-and-how-to-fix-them",
-      "date": "2026-12-16"
-    },
-    {
-      "id": "auto-art-4e2d2a64",
-      "type": "article",
-      "title": "Data Science Has Split in Two: 3 Questions to Pick Your Side",
-      "desc": "[Skills] From Towards Data Science",
-      "url": "https://towardsdatascience.com/data-science-has-split-in-two-3-questions-to-pick-your-side/",
-      "date": "2026-12-16"
-    },
-    {
-      "id": "auto-art-2e5f8e55",
-      "type": "article",
-      "title": "Beyond None: Using Sentinel Values in Python the Right Way",
-      "desc": "[Skills] From KDnuggets",
-      "url": "https://www.kdnuggets.com/beyond-none-using-sentinel-values-in-python-the-right-way",
-      "date": "2026-12-15"
-    },
-    {
-      "id": "auto-art-ce24354f",
-      "type": "article",
-      "title": "How to Fix Power BI Matrix Totals That Don't Match the Column Sums",
-      "desc": "[Skills] From Towards Data Science",
-      "url": "https://towardsdatascience.com/how-to-fix-power-bi-matrix-totals-that-dont-match-the-column-sums/",
-      "date": "2026-12-15"
+      "title": "NCERT Data Analyst Recruitment 2026: Walk-in",
+      "desc": "[Job Market] From FreeJobAlert.Com",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOc2tHbGpFS2hvOVlidWRRNGF1QS1FbVoweUtCN0pKY1NkUTgybUh0Yjg1aF94ZXltNDkwSWQ2TjVuWi1VS3pKbllYT2RMOHZzOEo3RkYxSUFkQ0lUZDJocDhZZ1NGejM5eGYtWWFVVzVjejNabFFsTDF3aW9qaFU4bElnOHhKZWUz?oc=5",
+      "date": "2026-12-14"
     },
     {
       "id": "auto-art-f40bbd98",
@@ -89,36 +113,12 @@
       "date": "2026-12-11"
     },
     {
-      "id": "auto-art-5e925e05",
-      "type": "article",
-      "title": "What’s new with Google Data Cloud",
-      "desc": "[Skills] From Google Cloud",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTHdVeXdjY2RRVHJGSWhFZnJKZ1JaSWFPUTVJWjVlT0pwZEE0ei1tbE1odm5VbHREcnVDUmJOYTc1elc5eXZkaC0wVE1keTlYLVg4bEs0Rk1OOWswN1QtVEVOeG5QdEc3aU9aMm5IUjYxai11QTI0N0lwUG90bHBQLTYyVDJXd2ZVaG9vQ3R4WQ?oc=5",
-      "date": "2026-12-11"
-    },
-    {
       "id": "auto-art-82227f40",
       "type": "article",
       "title": "10 AI Research Papers That Shaped Modern AI",
       "desc": "[AI] From Analytics Vidhya",
       "url": "https://www.analyticsvidhya.com/blog/2026/12/ai-research-papers-shaped-modern-ai/",
       "date": "2026-12-09"
-    },
-    {
-      "id": "auto-art-b5d8316d",
-      "type": "article",
-      "title": "Model Abliteration Explained: How LLMs Can Be Made to Refuse Less",
-      "desc": "[AI] From Analytics Vidhya",
-      "url": "https://www.analyticsvidhya.com/blog/2026/12/model-abliteration-explained/",
-      "date": "2026-12-08"
-    },
-    {
-      "id": "auto-art-2e1a1b9f",
-      "type": "article",
-      "title": "SQL Learning Roadmap: Skills, Courses and Topics (2027)",
-      "desc": "[Skills] From Coursera",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1YaDY2NVY1VVhMa1B2R0lJandCT1VScFJJTzkyU1RwNHlvcVpXT3VjOFJ2V1hYX2gxS19VZ2EtbWpVZnpvRHNxMGtnOFdIMXdCZTM4Ql81bW9sSzVlTjNLbzNvZjFoQQ?oc=5",
-      "date": "2026-12-02"
     },
     {
       "id": "py1",
