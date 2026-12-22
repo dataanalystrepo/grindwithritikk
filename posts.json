@@ -1,6 +1,30 @@
 {
   "posts": [
     {
+      "id": "auto-art-68afadcd",
+      "type": "article",
+      "title": "AI and Quantum Computing Are Threatening Modern Encryption: Are We Ready?",
+      "desc": "[AI] From KDnuggets",
+      "url": "https://www.kdnuggets.com/ai-and-quantum-computing-are-threatening-modern-encryption-are-we-ready",
+      "date": "2026-12-21"
+    },
+    {
+      "id": "auto-art-16727357",
+      "type": "article",
+      "title": "Turn the SDLC Into a Loop for Agents That Build and Become Software",
+      "desc": "[AI] From Towards Data Science",
+      "url": "https://towardsdatascience.com/turn-the-sdlc-into-a-loop-for-agents-that-build-and-become-software/",
+      "date": "2026-12-21"
+    },
+    {
+      "id": "auto-art-71466a6e",
+      "type": "article",
+      "title": "The State of Agentic AI in 2027: Where We’re Headed and What’s Overhyped",
+      "desc": "[AI] From KDnuggets",
+      "url": "https://www.kdnuggets.com/the-state-of-agentic-ai-in-2027-where-were-headed-and-whats-overhyped",
+      "date": "2026-12-21"
+    },
+    {
       "id": "auto-art-4565556d",
       "type": "article",
       "title": "10x More Data Cut a Simulated AI Hallucination Floor by Just 34% to 54%",
@@ -47,30 +71,6 @@
       "desc": "[AI] From Towards Data Science",
       "url": "https://towardsdatascience.com/hybrid-text-to-sql-evaluation-high-accuracy-for-lower-cost-than-an-llm-judge/",
       "date": "2026-12-18"
-    },
-    {
-      "id": "auto-art-05a33320",
-      "type": "article",
-      "title": "Self-Optimizing Inference Engines: What They Are and Why They Matter for AI Agents",
-      "desc": "[AI] From KDnuggets",
-      "url": "https://www.kdnuggets.com/self-optimizing-inference-engines-what-they-are-and-why-they-matter-for-ai-agents",
-      "date": "2026-12-17"
-    },
-    {
-      "id": "auto-art-46e392a9",
-      "type": "article",
-      "title": "Freehand vs. Codex: The $25-Per-Failure Break-Even for Agent Harnesses",
-      "desc": "[AI] From Towards Data Science",
-      "url": "https://towardsdatascience.com/freehand-vs-codex-the-25-per-failure-break-even-for-agent-harnesses/",
-      "date": "2026-12-17"
-    },
-    {
-      "id": "auto-art-13c1ce0c",
-      "type": "article",
-      "title": "This 27B AI Coding Model Is Smaller Than 6GB",
-      "desc": "[AI] From KDnuggets",
-      "url": "https://www.kdnuggets.com/this-27b-ai-coding-model-is-smaller-than-6gb",
-      "date": "2026-12-17"
     },
     {
       "id": "auto-art-5e925e05",
