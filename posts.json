@@ -1,6 +1,38 @@
 {
   "posts": [
     {
+      "id": "auto-art-7d54290e",
+      "type": "article",
+      "title": "The Team Behind n8n Just Released an Open-Source AI Agent With Its Own Computer",
+      "desc": "[AI] From KDnuggets",
+      "url": "https://www.kdnuggets.com/the-team-behind-n8n-just-released-an-open-source-ai-agent-with-its-own-computer",
+      "date": "2026-12-23"
+    },
+    {
+      "id": "auto-art-f185bbc2",
+      "type": "article",
+      "title": "How to Share Claude Dashboards With Row-Level Security on Google Cloud",
+      "desc": "[AI] From Towards Data Science",
+      "url": "https://towardsdatascience.com/how-to-share-claude-dashboards-with-row-level-security-on-google-cloud/",
+      "date": "2026-12-23"
+    },
+    {
+      "id": "auto-art-beed1e6e",
+      "type": "article",
+      "title": "Top 6 Python Libraries for Structured LLM Outputs",
+      "desc": "[AI] From KDnuggets",
+      "url": "https://www.kdnuggets.com/top-6-python-libraries-for-structured-llm-outputs",
+      "date": "2026-12-23"
+    },
+    {
+      "id": "auto-art-38000b2b",
+      "type": "article",
+      "title": "7 Steps to AI-Ready Production Tables, From Data Catalog to Evals",
+      "desc": "[AI] From Towards Data Science",
+      "url": "https://towardsdatascience.com/7-steps-to-ai-ready-production-tables-from-data-catalog-to-evals/",
+      "date": "2026-12-23"
+    },
+    {
       "id": "auto-art-3aa320ef",
       "type": "article",
       "title": "AI for Business Automation: How to Build and Run a Company With AI Agents, Tools, and Real Examples",
@@ -17,28 +49,12 @@
       "date": "2026-12-22"
     },
     {
-      "id": "auto-art-6da1a63e",
-      "type": "article",
-      "title": "7 Free Courses to Learn AI Engineering Over the Holiday Break",
-      "desc": "[AI] From KDnuggets",
-      "url": "https://www.kdnuggets.com/7-free-courses-to-learn-ai-engineering-over-the-holiday-break",
-      "date": "2026-12-22"
-    },
-    {
       "id": "auto-art-8d761964",
       "type": "article",
       "title": "How to Pause a LangGraph Agent for Human Approval and Resume It After a Shutdown",
       "desc": "[AI] From Towards Data Science",
       "url": "https://towardsdatascience.com/how-to-pause-a-langgraph-agent-for-human-approval-and-resume-it-after-a-shutdown/",
       "date": "2026-12-22"
-    },
-    {
-      "id": "auto-art-68afadcd",
-      "type": "article",
-      "title": "AI and Quantum Computing Are Threatening Modern Encryption: Are We Ready?",
-      "desc": "[AI] From KDnuggets",
-      "url": "https://www.kdnuggets.com/ai-and-quantum-computing-are-threatening-modern-encryption-are-we-ready",
-      "date": "2026-12-21"
     },
     {
       "id": "auto-art-16727357",
@@ -49,28 +65,12 @@
       "date": "2026-12-21"
     },
     {
-      "id": "auto-art-4565556d",
-      "type": "article",
-      "title": "10x More Data Cut a Simulated AI Hallucination Floor by Just 34% to 54%",
-      "desc": "[AI] From Towards Data Science",
-      "url": "https://towardsdatascience.com/10x-more-data-cut-a-simulated-ai-hallucination-floor-by-just-34-to-54/",
-      "date": "2026-12-19"
-    },
-    {
       "id": "auto-art-3a021988",
       "type": "article",
       "title": "Introducing AI SQL Analysis in Oracle Enterprise Manager 24ai",
       "desc": "[AI] From Oracle Blogs",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcGRFU0phLVhWLUxaT1I5Nm5SVlE1TE1ldEYxTWRqQ2xUdE1Vdmd5RnNhTFE0WF9YY1Y4Ujd2ZjY3TmlYdDhaMFhNemFQYndXQUQ3TXg0Ujl3Q0cyMHd3RmdnNWVGMU51OUZ4RnBtTEZJLWE3UkVVUzR2SThqUzMzV2hYNUN0NTVoMW01amF2Mzk1eXJUSHdwYm1RMEw4a1lIUmc?oc=5",
       "date": "2026-12-19"
-    },
-    {
-      "id": "auto-art-6fac3619",
-      "type": "article",
-      "title": "Protecting Your AI Crown Jewels: 3 Defense Principles",
-      "desc": "[AI] From Towards Data Science",
-      "url": "https://towardsdatascience.com/protecting-your-ai-crown-jewels-3-defense-principles/",
-      "date": "2026-12-18"
     },
     {
       "id": "auto-art-5e925e05",
@@ -113,12 +113,12 @@
       "date": "2026-12-09"
     },
     {
-      "id": "auto-art-b5d8316d",
+      "id": "auto-art-8be0ace7",
       "type": "article",
-      "title": "Model Abliteration Explained: How LLMs Can Be Made to Refuse Less",
-      "desc": "[AI] From Analytics Vidhya",
-      "url": "https://www.analyticsvidhya.com/blog/2026/12/model-abliteration-explained/",
-      "date": "2026-12-08"
+      "title": "NCERT Data Analyst Recruitment 2026: Walk-in",
+      "desc": "[Job Market] From FreeJobAlert.Com",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPc29uY0Vpc1ZtdlVuU1lIVGhoUDVrTUxpeUc3LWMtc2ZqRVVGX1FJLWRlRURuYlFpalRpZkVSRFNCMWdIWURWdlAxZGNFWWZoWXJuWG1TUFB2bDE5b1F1Y1FNcVNPVktxVmpNTS1aVGxlczFPRVVOWlBVYWhKSGU5OFo2NkxONXZz?oc=5",
+      "date": "2026-12-07"
     },
     {
       "id": "py1",
