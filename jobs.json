@@ -1,28 +1,88 @@
 {
-  "updated": "2026-12-24T09:06:20+00:00",
+  "updated": "2026-12-25T09:18:18+00:00",
   "jobs": [
     {
-      "id": "UnJuNHRMeEhoN2NoLTZxQ0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXalpyVEZoclVGTXRZMlJvUW1wUmJ6UnhVblJTUVVwd2N6QlpTRGxNYlcxUGJHRnJZMUl0WTJWMk1qSk1aMEZtTkU5TldFcENNa1ZNYTBwTk1uRkpialpuYlMxVWIxbDJla1ZDVVRSc00yUmxjbVpPWWtkcE5XRmxUMmhSZVdOT1ZWbHllR3RtVjNaUE0wNDVhRmQxZEdabGRHWmZVR281TTNodmVrczRUVVU1WHpKVk1rd1NGMmxQUVhOaE9XNDVUamQ1WjJsTVRWQnhTa3QxTmtGekdpSkJTRTR3UlRkR1ZqVmpVbWd5ZDNWMFdubGFObHBOY0dSaU9WTlBlWFp2UzNWUjo4Mjk0MWY5Yw",
+      "id": "UlpyMUNsTlZRMnZzVzNvTEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXWEIxYVdSSldrd3hRbTFTTkc1TlRrVnFNMHRhV21wdWVqbEdlbE5tVWtSVGVTMXpPR3BzU1d0MmFTMWhjRlJ2TjJkSlNqTnNOMmwxZVVabWMxUkVWVmx5UkRSdU9IZFNka2x2VVhWSmFVSnRPV2M0T0hSaVYwNHdhMGhtYW5KclRreE5VR1pDWDNkUFoxaGFYMWQ0V1RaSVZGUXdVR1ZTVnpSWldrNWxVVnBNTWpGVk4wSVNGekpVVVhWaE9FeHdSbDkxVW10a1ZWQTJPSGxpZFVGRkdpSkJTRTR3UlRkRlFXZzVjV1p0TmpCcVRHMWphbFp1WjFFdGFEaDRRMW95VW5oUjpjMjEwMzhkZg",
+      "title": "Data Analyst - Senior",
+      "company": "Federal Express Corporation AMEA",
+      "loc": "",
+      "level": "Experienced",
+      "source": "FedEx Careers",
+      "url": "https://careers.fedex.com/data-analyst-senior/job/BB3E4E281870802B9B988FDC6C67AF72",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "MkdIVnhPVGZMR1ZCOE9pTUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVTlFTm1nMFUzZEpaV2c1T1VsQ1ozWkNRemxMVkRrek5scGFMWEpwTlhrdGJuTTRVMVZEYVVoWVowSXpTVWN6WjJKWVoxQlhZV1ZZUzJ4blFXcFNhbkZXT1Uxb2IyUXhka0pIUjAxc01rZG9Va1o2ZDAxQ2JUWjZhSGRPV1ZNeGF6STFaMjVhYnpCWVZrNUZVMmxxTnpCRE4wRlhPRmhZWVZOQlRXMW9NbHB3YVhwQldtRVNGekY2VVhWaFgxZ3hRblZsTmpWUFZWQnpXVE52ZDFGWkdpSkJTRTR3UlRkSU5tTTJjMjlPUkVVNU9UZENSRlF6VkVweE9ERTVRMHhRVERCMzphZjljM2RlZg",
+      "title": "Data Analyst Trainer",
+      "company": "Express Consulting Services",
+      "loc": "",
+      "level": "",
+      "source": "Shine",
+      "url": "https://www.shine.com/jobs/data-analyst-trainer/express-consulting-services/20434687",
+      "date": "2026-12-24"
+    },
+    {
+      "id": "VE4zcXdtQkFiQVJoVVB0eEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbG81VmxwVlowSTNlRUZNYWkxaVFVSkZhbU54UzNkMVNUVmxRVnB2WjNsNWIxY3hNbVEzZEdaVllUUnhWVWgwYzJKRGRVVjRiVmRvZW5KVGJsZE9hbUUzV1dsdFkxZGZWR2hSVVU0NGNVTnljRTgwU0dWWmJqZFNXbkF6UkZKMFFuUnZObFZhY214c2JGRnBhRVJGUmpKMGVUSm5MV3h0U25scmIxRmZYMjlZVURkNFNGOFNGekY2VVhWaFgxZ3hRblZsTmpWUFZWQnpXVE52ZDFGWkdpSkJTRTR3UlRkSGFGUnZXRGxSVFVGNk4wZGxPVTl0YTJaNWRVaHBlREZ4VjBOMzozMTc3MmY5Mg",
+      "title": "Data Analyst (Contract)",
+      "company": "Lotus and Phoenix LLP",
+      "loc": "Lucknow, Uttar Pradesh",
+      "level": "",
+      "source": "Shine",
+      "url": "https://www.shine.com/jobs/data-analyst-contract/lotus-and-phoenix-llp/20443607",
+      "date": "2026-12-24"
+    },
+    {
+      "id": "UHlvZnNLZVZZbWhQUVNWcUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVkk0Y25wNlNXWk9SbVpsV0UxUGNucFllbXRWUVhkcGJsUlhTMFk1V1ZkSVZVTnJPVzVMZDE5SmVuUlhObkV0VkZwSE5WRktTVUZuWW1kSFRsQm9aa0pUVWtSRFdXVXpYMHhrUzNKeVYwRjJiMFJyYzJ4a1VqVmhSRll3VmxWZlpUZDBOMmRLVVV4bVFWOWZZMTlrY0ZCc2RtcGFObXcyZW5keVFqQkZkSE5KVG01VWNXMFNGekY2VVhWaFgxZ3hRblZsTmpWUFZWQnpXVE52ZDFGWkdpSkJTRTR3UlRkSWVWQk9XVTlzUjNKUVRIQnRNbHBaTW5RMGFHZFNaVFp5VmpGUjpkNzgwMzMwMA",
+      "title": "Pharma Data Analytics – IQVIA",
+      "company": "Info Origin Inc.",
+      "loc": "IN",
+      "level": "",
+      "source": "LinkedIn",
+      "url": "https://in.linkedin.com/jobs/view/pharma-data-analytics-%E2%80%93-iqvia-at-info-origin-inc-4504962703",
+      "date": "2026-12-24"
+    },
+    {
+      "id": "bjV6WDZ5Z2JoQXRpOGFZVkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbWh2VDJSTWRuQnBRVlJFVW5SdlFrb3RjbE5FZDA5Q09VdGpkVXhOV2w5NlNFc3pjMWN5YkUxUGVIUmlhV1JxZVVsMFUweDFkbTFpU1dnM1R6aEdlVkI2UzNwNllXWnRhRVl0VjJaeGRVSlliRFpuZWtobVpFVlVTRmRFYTFZNVJsSlNXak5hYzAxcFFrbFpNV2xIUkdSNVgwWjJXVFpaVVRGZmVqQkJhRkUzVEVSeGNHRVNGekY2VVhWaFgxZ3hRblZsTmpWUFZWQnpXVE52ZDFGWkdpSkJTRTR3UlRkSVNGWmFVR2xHYW00eU5HVlZkVkJhYlhrMmNUQlZiV3QwWmpSMzozNDNmZjI5MQ",
+      "title": "Junior Data Analyst (only for fresher)",
+      "company": "Decabyte",
+      "loc": "IN",
+      "level": "Fresher",
+      "source": "Foundit",
+      "url": "https://www.foundit.in/job/junior-data-analyst-only-for-fresher-decabyte-india-70443539",
+      "date": "2026-12-24"
+    },
+    {
+      "id": "UVUxcGVtN2N4V3JTcktCckFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVGx3WW1velp6bFNMV0ZaYldwSU1IQm9jVlZhZGxWVFRtOHpSRWRSWlhWNFFYZFZNWFZFT0cwdFZWaHJjbVJOT1RGQ2RYSnJZMnBqUjBONFFUUlljWHBmZHpCVExVTlJkMU5GVUROTlJHbHdVMmhGVUV4b1RWRXhVMlZ4WWtKeU5EZHFWbkJ5ZDIxS1RXSkZaSGxuVjNKU1dtNXJOa2g0VjNNMFMyRkxSRmhHYzJwblRsY1NGekpVVVhWaE9FeHdSbDkxVW10a1ZWQTJPSGxpZFVGRkdpSkJTRTR3UlRkSWRFUmtWekJNWVVoTWJtOXRUME42ZEdGeFltSk5iVEZZY3kxUjoyM2RjNTU4Yw",
+      "title": "Principal/Senior Software Engineer - Mobile Monetization (Data Analytics)",
+      "company": "PubMatic",
+      "loc": "IN",
+      "level": "Experienced",
+      "source": "LinkedIn",
+      "url": "https://in.linkedin.com/jobs/view/principal-senior-software-engineer-mobile-monetization-data-analytics-at-pubmatic-4506166148",
+      "date": "2026-12-24"
+    },
+    {
+      "id": "ZVE4QU5NTzdPX2E1dVMxMEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXazh5ZVVFMVkycE5TV3RSUlZGUFdIY3hWMVJoZVdzemVtWnpUazA0WVZoek5FeExkVmxpUmw5b2JtVTRXRGhhV25KWmNITlhWRlpGUlRWQk9EQTVjWFZOV21kRmJ6TkxUVmN5WTNRMWRHcGpVV281ZFVoUmFXUlZRVFpTVm5aT2REY3RVRWN5VDFaSFNVUnhkRFY0YTJwclpGUjBORWxTTVdObVFrbEJhMDVhU2s5Vk5GRVNGekY2VVhWaFgxZ3hRblZsTmpWUFZWQnpXVE52ZDFGWkdpSkJTRTR3UlRkR1RXcG5YMkZwZFV4MlkyNDJWbkoyZWxaTFVrUmFNV294ZUVSMzo4ZWE1NGQwYg",
+      "title": "Data Analyst Trainer - Part Time",
+      "company": "Interzity",
+      "loc": "(Remote)",
+      "level": "",
+      "source": "Indeed",
+      "url": "https://in.indeed.com/viewjob?jk=f70e5e1f87fffd8b",
+      "date": "2026-12-23"
+    },
+    {
+      "id": "UnJuNHRMeEhoN2NoLTZxQ0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZalZLVERJMk1FOXdVamN0UVdSWmJFWm5ZV0p1TUhwdFgyOTNkVkUxTld3MVZqRkpXVVV4WldSalF6RkVWMnhGZGtSd1YwSjZjVlZPTWsxaVVUbFZOM2d5YmtGM1QwMU1OWGx5ZUVkNVFXSnpZbGhoVTFFMlkzbHNVbXhrWjAxNFIycDJOMVpmT0daVFZ6ZFdhRU5GWlVOYWEyeHdjM0ZpUlhSRGMzUjZVRXRJWm1oVE1HSVNGekY2VVhWaFgxZ3hRblZsTmpWUFZWQnpXVE52ZDFGWkdpSkJTRTR3UlRkSGJubHdWbEJwVlZFNGRYVklPVXBSYldSU1NpMU1VbXRtUW01bjo4Mjk0MWY5Yw",
       "title": "Immediate Joiners Required for Data Analyst (Oil & Gas)-Kochi",
       "company": "Deloitte",
       "loc": "Kochi, Keralam",
       "level": "",
-      "source": "LinkedIn",
-      "url": "https://in.linkedin.com/jobs/view/immediate-joiners-required-for-data-analyst-oil-gas-kochi-at-deloitte-4503830571",
+      "source": "NextLeap",
+      "url": "https://nextleap.app/jobs/data-analyst/immediate-joiners-required-for-data-analyst-oil-gaskochi-deloitte/nnzbgact",
       "date": "2026-12-23"
     },
     {
-      "id": "NVVFbTZkQmNRNkMwTGN3QkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXazVyZEZoelVsTkNNSFIyU1Vsa1dWTm5YelJ0T1VKWmFHOXdXSHA2UmtwbWJFZDFiRTVEZFZoV2RWY3daRWQxU0ZNNFlqa3pXbk5zWmxnNE9WOXpkWGxtYzJRNWEwZFBUa1JMZG0xUmFXdFdjREZ0TkZkdWJtZHdjRXhFWm1veFdqWkpWVTlOYkZKTFlYWmFZMU5JTlVoSmMzcFhSRUpvV25sT1RqUm5Sblp5YVcxUGFVc1NGMmxQUVhOaE9XNDVUamQ1WjJsTVRWQnhTa3QxTmtGekdpSkJTRTR3UlRkR2FtTllTWFJ6WmtWWE5Yb3lYMnc0UVY5YVRsVm5VV2xJVEdSMzozNTUxZTg5MQ",
-      "title": "Data Analyst",
-      "company": "Pspr",
-      "loc": "Panaji, Goa",
-      "level": "",
-      "source": "Apna Jobs",
-      "url": "https://apna.co/job/panjim/data-analyst-517014898",
-      "date": "2026-12-23"
-    },
-    {
-      "id": "eVIzdkNkdW1fZF9WNDJ6NEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXWEJQUW1GdWRHeG9URmN0YmkxSFYyVlVSRkJIZURRNVNYcE5jbXhDY1daRmNqUklTakp6UkZOcU4zTTNPV1J3VUdrd1owUktWRXhPYTJOdGRFNVhSbDlzVXpWbWJFaE5kRzVvWTFaTmRXSTNNalJaV2tvM2VUbFJPUzB4ZFhKUmMyMU5YekpxV0VWWmVUUldMVGxVUW5SNFdIUjVPWE5MVlVOWk56ZE5RbXc1UmxGSk0xa1NGMmxQUVhOaE9XNDVUamQ1WjJsTVRWQnhTa3QxTmtGekdpSkJTRTR3UlRkSGQxcEpSSEpZWkVrMlJrNVVRbGxPYm05a2RHODFSbGxKU0dOMzoxNDRkYTUxZA",
+      "id": "eVIzdkNkdW1fZF9WNDJ6NEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZa3RFY0dzdExUUk1Wa0ZGVUVKNk1EVXdTREpGVjBRdFduSXpZM1EwWld3M2JIRkVVMHQ1V1ROa2QyeG9RbE5pVjJOeWNGOTBUVzFTTnpaUVZWbFlWRGRmVFhaU1FWOVFOM28zVUdOMWEzSllSbTVVUjB4dlkyUjNZWFJQYkRWVlVsVjFjVTFWTURZMFJrRlBPRkJLVTJSMlVHWkNSbEZ0YzFWaFEyOVliamwwUVRadVFURVNGekY2VVhWaFgxZ3hRblZsTmpWUFZWQnpXVE52ZDFGWkdpSkJTRTR3UlRkSFIzUnlRakpDVHpSMlltWk9aM1l5Y1ZCV09HUlRRak5UVWpCbjoxNDRkYTUxZA",
       "title": "Data Analyst, 12 months contract, Mumbai - FitchGroup",
       "company": "OpenTalent",
       "loc": "(Remote)",
@@ -32,7 +92,17 @@
       "date": "2026-12-23"
     },
     {
-      "id": "YWR5SDVOZURhREFsMlFtWkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVXR2VkhSZk5uWXhUMlZGVUd4VGNpMDFiMnBGUzBsWmR6RjFUa1ZHWm0wNGVWUlBiR0V0Vmt4M1ZqVmxkVTVNY2tJMWVIQlRaR2w1Vm1VeVJWaGxUVXgxY1VWVWRreHdhamxGUm5OUFN6bGtXalo2VFhJMWJYVktaWFJYVlU5T2RGSnhPRWR3ZFVneFltTlNUMWxWZUVwdE5XMXJUemx6TkZaMFRXbFJTR1oyYkRSTlR6TVNGMmt0UVhOaE5tRldTRGRsVURsMU9GQTNVRWRmTkZGakdpSkJTRTR3UlRkRmVqTjVUbWhITm10V1Ixb3lUVk5DV1hjdE5VdGxjV0pwYXpKbjplY2E0MzdlMg",
+      "id": "NVVFbTZkQmNRNkMwTGN3QkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbkZmUzFwR016Sm9jbVo0VnpacU9HbExOa0UxVVVKVWRGSjJiall6TW1nMmVrdHBTMXBKZUdGTFFuVmFTalJ1ZFZZdFZEQnBUVzVrV0hkS2RHRTFOR2ROTVhKS0xVUkRhMk5RUnpVeVlrRXllV3RPYWxac1drWXdiVVF5T1VkS2FuWmhjR3g0UTBSblVtcE1hRUphTVhabFQxWkRkMlpRV0ZaYU1FTlhVbXBHZG10SVMxSVNGekpVVVhWaE9FeHdSbDkxVW10a1ZWQTJPSGxpZFVGRkdpSkJTRTR3UlRkSU5ubFFSVFJLU3pKT05EazJjMlJwU3pWemNIRktSbUpoYlhwbjozNTUxZTg5MQ",
+      "title": "Data Analyst",
+      "company": "Pspr",
+      "loc": "Panaji, Goa",
+      "level": "",
+      "source": "Apna Jobs",
+      "url": "https://apna.co/job/panjim/data-analyst-517014898",
+      "date": "2026-12-23"
+    },
+    {
+      "id": "YWR5SDVOZURhREFsMlFtWkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZamROUWtKTExWZDZhVU5yYzA5WFFXczRkbnBuZUZGbWR5MXNTVWxYU25aaFpYZEZXR2hTTkRobE5uWmFhRlpyWW1SVlRVcE5UbFpuTjJsWU9YVlBXbWQ0V0c1VVEycDFXVGhtU1daTU0wUldNMHRZT1dwWGVrcEtSRkJHWTFKMGMyNUVWR1ZyV0RCNlJVSjBlVzg0VmxJd1lXUjFURGcwTkdGWlJHdFFNa2xMYlZoM1pEa1NGekpVVVhWaE9FeHdSbDkxVW10a1ZWQTJPSGxpZFVGRkdpSkJTRTR3UlRkRmFuWklWSGw2YTNKNVN6Z3pWUzFzTTBWZmMzbExUMGxwY0VwMzplY2E0MzdlMg",
       "title": "Senior Data & Analytics Engineer",
       "company": "BlinkRx",
       "loc": "Bengaluru, Karnataka",
@@ -52,6 +122,46 @@
       "date": "2026-12-23"
     },
     {
+      "id": "cWxINjRPaHdTOE5zcmJOdkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVnAyU0Uxa1JrNWFjWGhuYm1Oa2QwOTFRM0pMVG13d1NtRlplRzlIYzFreFkwTjZVVkJwWTJWQ2RYRjZlVFpJZEUwMVlVUTNNR0UyU1hWb1drVm9NRlJUTURVemRTMXdiMlpNU1U1VVlsaDZjM0JzVTFONE4wUm5ZMk5VWlhaalVFTnJPV2hWT0RkSGFISlBRMXBsUW5sYVpEY3dMVkEyU1RselYzSTRZMkowYzJSMk1YUVNGekY2VVhWaFgxZ3hRblZsTmpWUFZWQnpXVE52ZDFGWkdpSkJTRTR3UlRkSE5VcFBiakpoUzBSM1RXZERkV2xsY25KbE1GSktTbVpMYzI5MzowMGJmODhjZg",
+      "title": "Analytics Lead",
+      "company": "Nokia",
+      "loc": "Thiruporur, Tamil Nadu",
+      "level": "Experienced",
+      "source": "LinkedIn",
+      "url": "https://in.linkedin.com/jobs/view/analytics-lead-at-nokia-4503190051",
+      "date": "2026-12-22"
+    },
+    {
+      "id": "VWpra3VodlpZd3BHdFhBekFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXUzFtU0dKeFltMVRjbk0yVFRsTGRGVk9SMHBpTVZabmVtMDRSV05aVFVodFlVRmxWMlpzYW04MlpFNDBVRlIxTFhCdk5XeFViR0kxY1ZrNWR6UldaazkzT0c5blNtbG9Xa1p1T0V3MWJHbFZTVE5LYzJOb1R6UlRNRzFQYzNGbWRIaFZXbmxPUkhsa01FTlZZMFpIY0dwRFdFSm9RWEZRZVdJMGNYaFZkRUZIVGtodGRFc1NGekY2VVhWaFgxZ3hRblZsTmpWUFZWQnpXVE52ZDFGWkdpSkJTRTR3UlRkSFdVeHNPWFZOUkdWd1psazJNSGR3VVcweVFUTnBaREJxUWtkbjpkN2Y5ZTgyNQ",
+      "title": "Advanced Specialist, Product Data Analyst (Delhi)",
+      "company": "Pearson",
+      "loc": "New Delhi, Delhi",
+      "level": "",
+      "source": "Jobrapido.com",
+      "url": "https://in.jobrapido.com/jobpreview/3878369917631725568",
+      "date": "2026-12-22"
+    },
+    {
+      "id": "WGdKYTNnUmd2dkN3SU4tRkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbTU2V1VKMVoyOTVRVVJHWTNZM1JrOUhWRWxHWW5JdE4wZE1XbWhWU0dkd1dqbFhWVTFIVTFaclJuWXhTM041T0V0bFNWVkZkVXBLVTJkNlFqWTBNRUZ4V21VMU0weENhRzFPU0VKM2JFNU9UMlF4VmtoR1NsaEZTVTB5VlhORllUaDRkVVpIVGxWNGJUZHhXRVl5ZDFFNWVXNHRZV2xyYkY5QlEwODVhM2h6Um5OS2FXOFNGekY2VVhWaFgxZ3hRblZsTmpWUFZWQnpXVE52ZDFGWkdpSkJTRTR3UlRkSVptczRaVEpGWDNKM2EzSllZazFmZGtGeWFsUm5iVTVGYm1GMzowMzYwNGNlNw",
+      "title": "Data and Insights Consultant",
+      "company": "Visa",
+      "loc": "Bengaluru, Karnataka",
+      "level": "",
+      "source": "LinkedIn",
+      "url": "https://in.linkedin.com/jobs/view/data-and-insights-consultant-at-visa-4505180726",
+      "date": "2026-12-22"
+    },
+    {
+      "id": "S1JQbFdDX1JQUUxiWEtFaUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbm94WTFRd2VuUjZVR1l4WWxaSGFFdExSMUJ6V2sxMFJrZEhaemhITUhGV2NtVXhhWEpTUkRObFRrUlZlVWhxV1RSYVNubGZVR0poTUdsa1F6ZEVOV1EzZGxaVlJtRXlObGxuY1cxaVpYWjVjbDgzWW1WTFJGOVdVMFZzT1hWWllYQlVkMnRqVWxSQmIybDZMVlJ5TTA1cFgzVkpiME4xUTA1dE4wNDVkMlkzVTNBd1NqSVNGekpVVVhWaE9FeHdSbDkxVW10a1ZWQTJPSGxpZFVGRkdpSkJTRTR3UlRkSFFYTnZNbkIzUmxBNGJURmhhMU5DYm5aQk1tVTJVVmhsTVRaQjowZjcwNDFkYg",
+      "title": "Analyst - Data Governance",
+      "company": "Wesco",
+      "loc": "Bengaluru, Karnataka",
+      "level": "",
+      "source": "ZipRecruiter India",
+      "url": "https://www.ziprecruiter.in/jobs/660858941-analyst-data-governance-at-wesco",
+      "date": "2026-12-22"
+    },
+    {
       "id": "YUt6LWRSblVqeU0yUzQzWkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVk5WVjFKS1dWWnhZMnd4TWpKUVJtVmZaaTA1UzFWRGVqQjJURnB0VFU5SVVrOTZhMkk0UldvMldGRkRaa2c1WTNOa2VscElZV2hMYmtOVmIxRmpOSEF3VTNsZk9GcEdjRlJtVFVWbFNFNUxZVXhhV2s5T1VYVTVWMjlGYWs1dVEzZzNNVmhWUTBWRFJuUlhVRXBFVFUxaE9WYzBRVU5TVjJSVVUzQkhXbWxUZEdaaWFuVVNGMmxQUVhOaE9XNDVUamQ1WjJsTVRWQnhTa3QxTmtGekdpSkJTRTR3UlRkSWNHZFdValZuYzI5cVRGUmtjRXR6Vm01VVYzSmhSRkE0V21KQjoxMmFmNjkzNw",
       "title": "Data Science / Data Analyst Trainer",
       "company": "SkillCircle™",
@@ -59,26 +169,6 @@
       "level": "",
       "source": "LinkedIn",
       "url": "https://in.linkedin.com/jobs/view/data-science-data-analyst-trainer-at-skillcircle%E2%84%A2-4504430069",
-      "date": "2026-12-22"
-    },
-    {
-      "id": "UHlvZnNLZVZZbWhQUVNWcUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZWHBQWm1oT1IxQXdYM0V5VVMxS2RWZzVYMXBFTVVJdFJWQjZRVWhCVTB0c2VEVk9MVVJQY0UwNFFWSTJNR1ExVWpKVFowMW9hM3BSY1ZNd1pWOXhlSGhOTmxoc2RXdEpSR2h2Vm1aSmFqWnpkR2gwYTFaaU5sYzFUMm8yYTFWM1RHcDFaa3QzVDB4eU0wOXdia2x6UjFSVWRsaDRZVWxYVWxWblptUmlPVXB5VEdSVUxUa1NGMmxQUVhOaE9XNDVUamQ1WjJsTVRWQnhTa3QxTmtGekdpSkJTRTR3UlRkSVl5MVNPWFZzWWkxWFRFZGllR281YVdSVVdESldPRkk0ZUVaUjpkNzgwMzMwMA",
-      "title": "Pharma Data Analytics – IQVIA",
-      "company": "Info Origin Inc.",
-      "loc": "IN",
-      "level": "",
-      "source": "LinkedIn",
-      "url": "https://in.linkedin.com/jobs/view/pharma-data-analytics-%E2%80%93-iqvia-at-info-origin-inc-4504450726",
-      "date": "2026-12-22"
-    },
-    {
-      "id": "cWxINjRPaHdTOE5zcmJOdkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZWFJ3TURWNWIxVndVSEExTkhwV1J6VlNiVEl3YTBsRFoybFBkRnBYVjJaZlJXTkJWMkUyYzBWMllXRklWM0ZGU2taWU5FOUtSMVpoVUROM01VTmFUbGhIU0VoNWFsSnBia293WlVGT0xXSnZTV0YxU1ZSamJUUmpjMUY0V25GQk5FUXlaRWczVTNaWVRFSjZibGR2ZUUwek9UZ3RNWEI1VWpkaU9VdDJkRVJCWVdZMFpVMFNGMmxQUVhOaE9XNDVUamQ1WjJsTVRWQnhTa3QxTmtGekdpSkJTRTR3UlRkR1kxVk9ha0ZzYzNZeE5rNDRTM2xsWmpSRll6WkZORFZCVDFobjowMGJmODhjZg",
-      "title": "Analytics Lead",
-      "company": "Nokia",
-      "loc": "Thiruporur, Tamil Nadu",
-      "level": "Experienced",
-      "source": "LinkedIn",
-      "url": "https://in.linkedin.com/jobs/view/analytics-lead-at-nokia-4503190051",
       "date": "2026-12-22"
     },
     {
@@ -112,6 +202,16 @@
       "date": "2026-12-22"
     },
     {
+      "id": "bFF1SVRoVXIwanE5WldrRkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbGRmVm1zME4yRTJOemRtUkVVMWJGZEJaREZCUkd0VVQwRTNhWEYwZDFSSVZFTk5NVTU2YlVOS1ZHNUlNRGczTW05Wk1ISk5UR290TW5SV1VFUlJabDlIWWsxM1ZGUkhXVVZaUVRnMFVtcFhOV2RWTW1kM2REQnZOVU4xVlVaUlZrZFFiR3d5TTB4emNqSjNPWGRGYUUxaFpFUmZWRFJoZGtkZmRYUmpUWEJCU3pGME0wOFNGekpVVVhWaE9FeHdSbDkxVW10a1ZWQTJPSGxpZFVGRkdpSkJTRTR3UlRkSVQydHlSbkZ4Y1VkalVtcGpTVll5WlZNeWJtaDROakp6U2xobjphYzlmM2JkNw",
+      "title": "Data Analyst training in Mohali with placements (India)",
+      "company": "Dhanya4613932",
+      "loc": "",
+      "level": "",
+      "source": "Jobrapido.com",
+      "url": "https://in.jobrapido.com/jobpreview/5557719997431676928",
+      "date": "2026-12-21"
+    },
+    {
       "id": "NDBQTnQtZUVuQjBlRUFoTEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbGhOVUVJd2RrcG5SakZ4WmpoQmJEbDJkMlZ2T1RJNE4xb3pSekZaU1V4SWVtNUhZWEkyVjFVd05EaFBNRGgxYUhwT00yNVFaekZPY2xGdFltMVFiV1pKUm0xTE56VnVMV1pJWVdnNFlXMUdOVUprTjFKalUwUlBkM1J6ZW1sQlFpMUtjV2c0V2w5MGFXMTVRV05sU0ZoSVprSjZSbG95WVhoTmVEWnNkRWRGZFhkWVltb1NGMmt0UVhOaE5tRldTRGRsVURsMU9GQTNVRWRmTkZGakdpSkJTRTR3UlRkSVIzZzNSaTF4Um1ORVEwOURha3A0UVRsTGNqSnlYMjVFWDNoMzoxMmEwZDYzYQ",
       "title": "Data Scientist - Machine Learning & Customer Analytics",
       "company": "Thomson Reuters",
@@ -129,16 +229,6 @@
       "level": "",
       "source": "Citi Careers",
       "url": "https://jobs.citi.com/job/pune/vice-president-data-science/287/104879537248",
-      "date": "2026-12-21"
-    },
-    {
-      "id": "bFF1SVRoVXIwanE5WldrRkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZa2RrZERNdFoycE5YMVV0V25KUmNDMDFXRU5uWXpkSWRXMUxVRzFhYTI1SlQxSmphMFZLVUd0MWIzSTFOVkF5Vm1zNFdsVkRkamxOU1RWTk9GOUpja1JWWDBGdFIwTTVSbVZtZFcxVFFrUk5ORFJFWlZaMlZreHpRVVpJT0RsT01FeEJjelJ3VWpKT1JGazRjMUZHVFRKZldrWmZNbGhFUlcxc01FOUtiMWMxTW5Cb1FqQVNGMEUwTUhKaE9HVnFRMGw1Y21oMlkxQXdZaTFPYTFGM0dpSkJTRTR3UlRkRmJtRTRlbm81UkVsSVozbEphalZsZW1KVVgwZHVSMGRGVm1sQjphYzlmM2JkNw",
-      "title": "Data Analyst training in Mohali with placements (India)",
-      "company": "Dhanya4613932",
-      "loc": "",
-      "level": "",
-      "source": "Jobrapido.com",
-      "url": "https://in.jobrapido.com/jobpreview/5557719997431676928",
       "date": "2026-12-21"
     },
     {
@@ -162,6 +252,16 @@
       "date": "2026-12-21"
     },
     {
+      "id": "R2NhQWsxZDRyaVdIdkF3bUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVlpGVTFCa1kwbHZabEJXWkVGSE1tTTNaekJ1VVdaQ1draHZaM1JqUlZCeWEzSnRXRXhWTVhsSloxY3hVRmx1YkdkelMyNW9PR3MxTFhONlZXWmpiblkzVW5sWGFWOHdhVnBDUkVGRU5VRlVVMFZrT0ZkUE4xWk9SbEY1VUVocVUwSlBhVGMzV0VSU01WTTBObkozVlVwWGJtaDRXRkJNVFVZNFkzWk1kVXBtUzNCSmFqRVNGekpVVVhWaE9FeHdSbDkxVW10a1ZWQTJPSGxpZFVGRkdpSkJTRTR3UlRkSFRVWlVTVkYxWkZGMldHbFJURFJGVTA0eVMzWXhUREV3WTJ4Mzo3OGEyZDEyNw",
+      "title": "Senior Associate- Data Science & Analytics",
+      "company": "Carrier",
+      "loc": "",
+      "level": "Experienced",
+      "source": "Shine",
+      "url": "https://www.shine.com/jobs/senior-associate-data-science-analytics/carrier/20353039",
+      "date": "2026-12-20"
+    },
+    {
       "id": "dnVCdTJvejV0Ui1ocmZQVEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVTFCZEUxeU0xOHlMVTVhZFdScmRsTnZXV05KU1ROM2NYVm9kbTh6YTJSdlRtZG5aekV0ZFZWR2FuZzNlbEZYUVhsMWVuaHRRWHBTZVhCTk5GTnFPSHBzYmpSM1F6aG9aa2czYWtSUmVGODVjMXA0T0dJeFFYSnpTWFpHUjBKbU5EZE9aRGxvTm1WWlJGUlFVV0l3TVVzMmMyTjNObk5YVW05TFdXVjNMVmxJVTNsd2NHWVNGMmxQUVhOaE9XNDVUamQ1WjJsTVRWQnhTa3QxTmtGekdpSkJTRTR3UlRkSFQwMVVTMUpGYUMxc01tUnBjVUpRVWtwbFYzWjFRVkZ0TTBGbjplM2MyNjZlZA",
       "title": "Data Analyst Gr Noida Greater Noida (India)",
       "company": "Sunshine Workforce Solutions",
@@ -169,16 +269,6 @@
       "level": "",
       "source": "Jobrapido.com",
       "url": "https://in.jobrapido.com/jobpreview/3296842615747510272",
-      "date": "2026-12-20"
-    },
-    {
-      "id": "R2NhQWsxZDRyaVdIdkF3bUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVlV3VFVSaGRTMXBTR3g1UVU1RU1uRTVRMVpsVUd4R2QzbDRhSGhrVkhWTGJ6RmhUSEpRVjE5eFZHNHlORVJ0T0d0VldFWkZOVEUyYTB4WmRqQmlkRlE0YkdWSlowMUZRVTVFWjFKMWQwMUhSM3B5UVVkWVpqaFpWR1ZhTTJwUVUxVldUVTlDVkVKdFQzcElaa3B4VDBsNk1tNVpPVEozUjNkdU9WOXNSWFZhVDBGM2JGb1NGMmt0UVhOaE5tRldTRGRsVURsMU9GQTNVRWRmTkZGakdpSkJTRTR3UlRkSU5UbEhjWE53VFhoM2IzZGtUMDFTY1dsb2R6SkNYM2xPUTJaUjo3OGEyZDEyNw",
-      "title": "Senior Associate- Data Science & Analytics",
-      "company": "Carrier",
-      "loc": "",
-      "level": "Experienced",
-      "source": "Shine",
-      "url": "https://www.shine.com/jobs/senior-associate-data-science-analytics/carrier/20353039",
       "date": "2026-12-20"
     },
     {
@@ -202,7 +292,17 @@
       "date": "2026-12-20"
     },
     {
-      "id": "YnB0blJkSDFJcl9uM2MxWkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVnBUYkZOelRHMDRXRU5uVVRWdFQxbEJia052UVZGYVEwZ3hjREZOTjBWcFVVcDFlREZVYVVGbGRuWXljMHN5WDNWWVdXUlpOM1JZV1RKT2EzSlRka1JNV1ZobE1rNVNlRFZGYTI4eFNXWm1hMTlHZVdGblNWbE1TR3BMVmtSQmNERkRNWFZYVDI5bWFuQXRNbXRDVURST1kzWmpaV2xJUXkxQldtMTZaVGRvWjJKQmFqWVNGMmt0UVhOaE5tRldTRGRsVURsMU9GQTNVRWRmTkZGakdpSkJTRTR3UlRkRlZFWTFNekpNV1hacVFua3hOek0xZDFCdVZqSTVVMmRZTkVGbjoxNjcwNzI1MA",
+      "id": "VXhhdXRIX2xYZmlTeUhVaUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZa3huTm1SNU0yOWhXREJTVUVvMlRuWmtha2xKUVhSRVZqZGhORk5XU1hCM2VEVktMV0pwVFdWd00wazFPVkpEZUhCT01YcElSRWQ1V2t0VlJtczNTMnRGTFU4d1QwOHlYM04xYUdaamJrMWxSMFZ2YURseVQyMHdWbTFyUkVGS2FqbDJNVGd0Y0dGak1VNHRlalJsV2tNNGVqZHdSbTk1U1VSbVNtOXhOM1ZaTkZKR1kwc1NGekpVVVhWaE9FeHdSbDkxVW10a1ZWQTJPSGxpZFVGRkdpSkJTRTR3UlRkSWMzaGhOalkzU1cxSGJqVTFUelJ3V0hnelJ6bExUMVJCU214UjoxODJkY2EyYw",
+      "title": "Data Analyst - SAM, AMS, Hana",
+      "company": "Super One Infotech Pvt. Ltd.",
+      "loc": "Nashik, Maharashtra",
+      "level": "",
+      "source": "Shine",
+      "url": "https://www.shine.com/jobs/data-analyst-sam-ams-hana/super-one-infotech-pvt-ltd/20346900",
+      "date": "2026-12-19"
+    },
+    {
+      "id": "YnB0blJkSDFJcl9uM2MxWkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXazlVY0VKU2NEbHNNMXAxZEhoSVgzbHdaWE5WUVdSSGJFdEdkbUZGWW5OdlNGVlVWM2RUTlc1dWMzRnRUekoxYUdsb2NsTkhjMEpDTWtSSk1HNTZSMmh5YWpobFlXaFZXRE51UnpsaWJXZHBOMUYxZVZVd01IWkZUWFp6ZW1kdE5GbGhUWFp1UXpoT1drUnJXbEJoYUZvM1J6SXRVM2xLYXpFeWVIaDFaRkEzT1RoTWN6RVNGekpVVVhWaE9FeHdSbDkxVW10a1ZWQTJPSGxpZFVGRkdpSkJTRTR3UlRkR1NuTkZTRUpwVVZCUWRsSllOWFJzV1VoQ1lsWk1lblJTV21KMzoxNjcwNzI1MA",
       "title": "Data Analyst Intern – Python & SQL",
       "company": "College KakshA",
       "loc": "IN",
@@ -249,16 +349,6 @@
       "level": "",
       "source": "Shine",
       "url": "https://www.shine.com/jobs/application-support-analyst-data-azure/kyndryl/20352086",
-      "date": "2026-12-19"
-    },
-    {
-      "id": "VXhhdXRIX2xYZmlTeUhVaUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXbFJMU0hFM1ZqRk9VR1EwV1hsdE1qUXRTblJ2YVRod1ptaFZkbFExUkVFeFJ6ZHZTVmh1Y1VSNFFWZFdhMnRtUW5sQ2VVUkJiVE5yYUVaa1lqWndibmc0YlMxdGRYRmpSMGxmYTBwSmJXcFpkelZ3Y2xaSmJFUnJMVWc0ZVZwcGFHRjFOMFJFT1Vsa1FqbHRhMFIxT1haS2VURmxWVXRZY1c1d1EzQk9aVXRWUjFWRWJGZ1NGMnRWUVhGaExVZ3dURFZ0WHpWUFZWQjJaR0ZFWjBGWkdpSkJTRTR3UlRkSWRWTnBVak5ZUzFneWVGWTJVVlJWZG5aMWFITmtiSE55ZVZSQjoxODJkY2EyYw",
-      "title": "Data Analyst - SAM, AMS, Hana",
-      "company": "Super One Infotech Pvt. Ltd.",
-      "loc": "Nashik, Maharashtra",
-      "level": "",
-      "source": "Shine",
-      "url": "https://www.shine.com/jobs/data-analyst-sam-ams-hana/super-one-infotech-pvt-ltd/20346900",
       "date": "2026-12-19"
     },
     {
@@ -312,7 +402,7 @@
       "date": "2026-12-19"
     },
     {
-      "id": "Y1JtaXVpTnNLR2Yta3kwaUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbVZUVUZGeFQzcGhSbmRyVGtGQlJEVnRNR1J6U0dwQ2VWaG5lRjl3WmxBeFJ6UlliRWxYWDBJNGJteHVTVkkwZG5SbVZYbFJVV2hSZURKMVJDMHdNVzlSWldwMk9XMDJkVzg1TFVRd05reExibUYyUkhSd2JHMUlPWHB1ZFROVFJtTTJRVkZOYTBkelZXUTRNV05OY1ZGcVNHNWhiamgwTkdaTUxXbElja1pxUlVwbFZtZ1NGMmxQUVhOaE9XNDVUamQ1WjJsTVRWQnhTa3QxTmtGekdpSkJTRTR3UlRkSVpHWm9Va1YzTm1vNE5WbFJaVEJDY3pKMVREUnBiVFF4T1UxbjoxZGFjOTYyYQ",
+      "id": "Y1JtaXVpTnNLR2Yta3kwaUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVmN4VWtOUGJrMXBibTlrWkRaU1NIaDNkMkZSVjFFdFJrbEROakJMVXpaa1VWbHhVVk5EY2xCVGMzcGhjVkZGUVc5Q1NHSnZTWFJxWjJreGQyOURlV3RGZFRVMVdubFdjV2czYkUweFVURXhlV1ZhU2t3NWFWWlFXa2hyYjJKeFRIbzJlRFJOVm5sR2RWTmhNVkpoZDFVMk1GZHBjMmxhUm5oTk5ubDRVbHAzY200emRuTVNGekpVVVhWaE9FeHdSbDkxVW10a1ZWQTJPSGxpZFVGRkdpSkJTRTR3UlRkR2NrOTZOV2R1Y1VOcU5WbzBhVlE1Y1VoUk1XWlJXREUzTkhkUjoxZGFjOTYyYQ",
       "title": "Data Analyst - Qnxt, Power BI, SQL",
       "company": "BRAINWORKS BUSINESS SOLUTIONS PRIVATE LIMITED",
       "loc": "Hyderabad, Telangana",
@@ -510,96 +600,6 @@
       "source": "Shine",
       "url": "https://www.shine.com/jobs/data-scientist-advanced-analytics-analytics-azure/rudransh-capital-advisory-services/20311298",
       "date": "2026-12-17"
-    },
-    {
-      "id": "NW81WkNXTTh4cEJmT2tZSkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbUppTFVacVozVnJka0l4YzJnMk1IUkxabm8xU0VsS2NsWmlWakpMVWw5d1EwVlFURlIyUm1oNVlWRjBUR0Z0VlRoWFgyRktVWGx5U1Vac1JGVjRjM0ZhY1RkWE1HRlBiMUY1UW1kbmVsRk9ha0p5Y214WGFtdFdNSFU0Y25ac01qTjFOV05oV2xkd2JFcFhVbmw2UmtOWlZUTklWalJEWW5NeVpEQnNOVEpYZFhWSk1Ga1NGMjQxU1c1aExXMHlUa2xIVFhkaWExQnpXV1Z4Y1VGbkdpSkJTRTR3UlRkSWNETk1VR2RLZVhrNVNXbDBNVTR6YjBSaWFXOHpOMHREUzNoMzoyNzlhZTBjNw",
-      "title": "Equity & Fixed Income Analyst (Financial Data Analyst)",
-      "company": "Bahar Infocons Pvt. Ltd.",
-      "loc": "IN",
-      "level": "",
-      "source": "Shine",
-      "url": "https://www.shine.com/jobs/equity-fixed-income-analyst-financial-data-analyst/bahar-infocons-pvt-ltd/20310819",
-      "date": "2026-12-17"
-    },
-    {
-      "id": "Nkdvdlo2aG1IMkw3MmMyTkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXWGRrVDA1aWJVWmZha0UwZFdGUVdHTlFjblZmZFZCeWQySlFhRkJXWW1NNFFrVTVRMWhIU3pGaVpIRkdSVmhvTFhKdFdsbDJhakJqWmtwdU5sVjNWSGRKUTJaYWVHeDZSM1F3Y21oZmVHMTNjRFJHT0ZoeVlXTkxVakJNTVdWUGVuRlJSMWhGZGpOdFUxWm9PVlF5VmtGVU4yMUJjVk5LVVVwaWJrWmhTM2RDYWxjelVqVVNGMWhtUVd0aFgwTmpUVTh0TkhGMGMxQmZURmRsYlVFNEdpSkJTRTR3UlRkSFpIazRVbkpCT1ZsS2JIZE5SbkZDUldKc1EyeEdOa1ZTVURaMzplOTM0ZjgwNw",
-      "title": "Ocean Freight Data Analyst & Automation",
-      "company": "Mployee.me",
-      "loc": "Mumbai, Maharashtra",
-      "level": "",
-      "source": "Shine",
-      "url": "https://www.shine.com/jobs/ocean-freight-data-analyst-automation/mployeeme/20282227?jobtype=cr&position_in_results=10",
-      "date": "2026-12-17"
-    },
-    {
-      "id": "eDBKU2ZzbmFfSW5XZEFqX0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVzFmY0hoWlV6RkhaMHh5V2xkUlJXMXlWRGd3V0U0M01DMDFhVXhzT1RoUVVUUjVMWFV5TjBkemFFaFNNV2hTT0hoUmQzSm1VMGg0ZUMwMmNIcFZORUZpYnpSdmVHMTJiM1ZsY2sxNWIzcE9WbUptTFd0NGVFaGZZbXhUVTNkSFIwOXBhbGszV0drMGMzTlpXblIwY1ZOR1ltRlJiRFpzWWxVdFMwcENiRjlNWjJGdmFqTVNGMWhmUVd0aFh6TnVTbVJsVkd0a1ZWQjJjR0ZMZFZGWkdpSkJTRTR3UlRkR04yUnRNMkpGWTJ4TFdIWnRTbTloYUdGNFZtVnBWSGRyY1dkUjo4ZjFiMjMyZQ",
-      "title": "Financial Analysis Specialist Advisor",
-      "company": "NTT DATA North America",
-      "loc": "IN",
-      "level": "",
-      "source": "LinkedIn",
-      "url": "https://in.linkedin.com/jobs/view/financial-analysis-specialist-advisor-at-ntt-data-north-america-4479027269",
-      "date": "2026-12-17"
-    },
-    {
-      "id": "TTBXeGJxSGp3SHVTRUFZSUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVlZTT1c4ME9YRkpPWGREYkZkZlVIVkxkRzFYVjFkUE0wUnRSVUp6ZDFCa2EyazFaRGRwYjJOdWFrbEljRzlMTWpCeFpXODBPRmRxWTBobFQwTjFlRzl1VlRkNWIwZzJSemt3VGtGQ2NuZGlXRXR5VkhCTFVsRXhWakJtWVROR1FYUXdkVUp4TVVGVFFVZ3RWR3MzZUVKeFVsaGFNRmhWTW5Gak5sOVZjVWt4T1ZGcU1EY1NGMnRWUVhGaExVZ3dURFZ0WHpWUFZWQjJaR0ZFWjBGWkdpSkJTRTR3UlRkRmJUZGhaMlZrTldSVVNGVmxWSGxtTlhsV2FHVldaa1ZKZERGbjo5NGIyNDU0ZA",
-      "title": "Junior Data Analyst",
-      "company": "Fleetx",
-      "loc": "Gurugram, Haryana",
-      "level": "Fresher",
-      "source": "SimplyHired",
-      "url": "https://www.simplyhired.co.in/job/TzrtVHzhkeetY_BE_npCR1AflkgTKz8NZSx6hAJdNZjqVUZg1fHyyQ",
-      "date": "2026-12-16"
-    },
-    {
-      "id": "bjY2REFYeFROZ0s5VnZFUkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVTloVVdJeFNsVlFPVnBLUzJGelZVRnpRVXBHUVRGNGNHSTJOREZaWVhkT2FHTXhXR2gwVEdKWlgzVkxTbmRmZGtOR01ERXpVMFY1V0cxek0yMTFTRWR4YUMwNGNFMXRTMmxVT0hWRWRuQjFOV2R0U0cxR2FWcEhWM2szZG10Q1lsRjRPVEpFWkRSSWNuSXphbGREWVVwbldEVndjV2xaWjBOQ1RuaHRjVEJEUlVSblZtMFNGMnN3UVhGaE9ESnhTVW95ZURWT2IxQTRTbWxFTmtGTkdpSkJTRTR3UlRkSVNXeEZiamRmYVRWd2VUZFRNMFZLYVVSWWRqRlVWWFF3UVV4Qjo2ZjBmZjcxYg",
-      "title": "Data Analyst - 0 To 1years - Immediate Joiners - WFO",
-      "company": "Savvysoft Technologies",
-      "loc": "Chennai, Tamil Nadu",
-      "level": "",
-      "source": "Olibr",
-      "url": "https://olibr.com/jobs/data-analyst-0-to-1years-immediate-joiners-wfo-savvysoft-technologies-hmvqv",
-      "date": "2026-12-16"
-    },
-    {
-      "id": "eE53RFJyME02dGU2a0ZkN0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZakZOWWtvMk1FOXpaRk50VFhoMlVXWlZVRTV2V2xSck5rdGZWMk5XU0ZsRWVEVk9aVEpXT1Zsd1lrUnZOMWxVYm04eWQzRkhSMXBRZFRsVmRIcHRVRFpNUWpGNmNVOWxPVUozVG1ZeE1tbEZVRlphWTFVeVkxRmhhbEI2WmxScloxTjRaRlJRUm1rellsUkdhRXBEVGkxTGVWWXhRa2wxVFU5TVdFSndSRk5VVkUxWFl6TVNGMjV3U1c1aE5XMUdTVFZQTTNkT05GQjVTVzEzZFVGdkdpSkJTRTR3UlRkSVZqRk9iM0p5U25wM2RYZGhibkJUUW0xaVYwOTZTekJoT1ZOUjo4NWVlNzcxZg",
-      "title": "Reference Data Operations Analyst",
-      "company": "WorldQuant",
-      "loc": "(Remote)",
-      "level": "",
-      "source": "HireDoor",
-      "url": "https://hiredoor.in/jobs/reference-data-operations-analyst-d15072",
-      "date": "2026-12-16"
-    },
-    {
-      "id": "eVB5NVBpaGpoaVpwTHJQTUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZa3gxYzFRMVYzUlhOV3R1WVdnMVRXbDJWMXAzUkVkdFRtNXViWFZMVldSVWNHcFdRWFJYWDA5MlJpMVZTV0pCYkdVM2EzVnhOR0puWm1OdmQzWkpjbkEwVTFSVWJHWmlTalpDUlhaUWJUUnFielpaTVRGa1prTTVkVTF4UTFSTFNVOTRkRk10VURWaWRqSlBTbUpxZDNkbFozaGlUV2cyWTNkd09FOU1PWEZ5UTFoU01VOFNGMWhxTUcxaE5HbDZTVXh4UVdrdFoxQnhZMjFFYzBGakdpSkJTRTR3UlRkSFRscDFWRkpTU1V0TlpIUnpVMFJ2YUdka1JrZEtNeko2T1RkbjpmYWZiY2JlOA",
-      "title": "Data Analyst – Analytics Engineering & AI",
-      "company": "Thermo Fisher Scientific",
-      "loc": "Bengaluru, Karnataka",
-      "level": "",
-      "source": "Thermo Fisher Scientific",
-      "url": "https://jobs.thermofisher.com/global/en/job/R-01369315/Data-Analyst-Analytics-Engineering-AI",
-      "date": "2026-12-16"
-    },
-    {
-      "id": "d0k5UGRmVjVCY0FLTXFtdEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXVVZhWDBKaU1pMURXbkJzYkc5dlJtTXdNa1JGYldnMFVGODRZemRTYjA0elVXTkJNV2xOTVZwUFZrdENXVEZuY1VwWmJuazNNMWg0TkV4UWJIVkhSMUJEVUVKR1VWVm5ibU5PU1haeGRHTXdNMng2VERScmR6SmhXRTV5VUhCSVlYcEpRV1J2ZFVoUk1uUlVRMFJyTVRCZlVtRnJVMUJHVldkdVpIRnFXRzFsZGxwa05Fc1NGMWhmUVd0aFh6TnVTbVJsVkd0a1ZWQjJjR0ZMZFZGWkdpSkJTRTR3UlRkSVZVVlFXRGRIZEZWak1Ha3pSemR1V2psMGIzSmxTbkZJYWpKMzpjMDBiN2E1NQ",
-      "title": "Full Stack Developer - Data Analyst",
-      "company": "SNAB Solutions",
-      "loc": "",
-      "level": "",
-      "source": "Shine",
-      "url": "https://www.shine.com/jobs/full-stack-developer-data-analyst/snab-solutions/20274170",
-      "date": "2026-12-16"
-    },
-    {
-      "id": "bFF6cy1YVmFuMnJNbThzdEFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZbXRrUlY5YWNUWXdhMUpSTjFKNVFXUjFTVXQyUjFCTldXcEdOSFJ6ZGpVd01WUmFkbEJyWld3dGNVbFJMV2QwTldsbE5XTk9URkp3TVdsVmNtUlJVVlJyWm14SGEyWnllSEpqVWtGRFdtWlpUemx2UTJrMFYzQTBVWGRHUjJjMVZGSjNORGxaYVMwNVJuUlROa2xLV1VWak9IaGtVV2hoTFdjM2NsTkNXR0ozZUZCVk1GQVNGMWhmUVd0aFh6TnVTbVJsVkd0a1ZWQjJjR0ZMZFZGWkdpSkJTRTR3UlRkSVNVTXhkMjl4ZDFCTVdFUnNaVzl6Wkd4MVZ6SmZjMWhNTFZCQjphOTc2Y2Q0OQ",
-      "title": "Design Quality Engineer - Data Analytics",
-      "company": "Philips",
-      "loc": "Bengaluru, Karnataka",
-      "level": "",
-      "source": "Philips Careers",
-      "url": "https://www.careers.philips.com/global/en/job/593207/Design-Quality-Engineer-Data-Analytics",
-      "date": "2026-12-16"
     }
   ]
 }
