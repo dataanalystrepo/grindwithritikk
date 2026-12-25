@@ -1,27 +1,11 @@
 {
   "posts": [
     {
-      "id": "auto-art-7d54290e",
-      "type": "article",
-      "title": "The Team Behind n8n Just Released an Open-Source AI Agent With Its Own Computer",
-      "desc": "[AI] From KDnuggets",
-      "url": "https://www.kdnuggets.com/the-team-behind-n8n-just-released-an-open-source-ai-agent-with-its-own-computer",
-      "date": "2026-12-23"
-    },
-    {
       "id": "auto-art-f185bbc2",
       "type": "article",
       "title": "How to Share Claude Dashboards With Row-Level Security on Google Cloud",
       "desc": "[AI] From Towards Data Science",
       "url": "https://towardsdatascience.com/how-to-share-claude-dashboards-with-row-level-security-on-google-cloud/",
-      "date": "2026-12-23"
-    },
-    {
-      "id": "auto-art-beed1e6e",
-      "type": "article",
-      "title": "Top 6 Python Libraries for Structured LLM Outputs",
-      "desc": "[AI] From KDnuggets",
-      "url": "https://www.kdnuggets.com/top-6-python-libraries-for-structured-llm-outputs",
       "date": "2026-12-23"
     },
     {
@@ -31,22 +15,6 @@
       "desc": "[AI] From Towards Data Science",
       "url": "https://towardsdatascience.com/7-steps-to-ai-ready-production-tables-from-data-catalog-to-evals/",
       "date": "2026-12-23"
-    },
-    {
-      "id": "auto-art-3aa320ef",
-      "type": "article",
-      "title": "AI for Business Automation: How to Build and Run a Company With AI Agents, Tools, and Real Examples",
-      "desc": "[AI] From KDnuggets",
-      "url": "https://www.kdnuggets.com/abacus-ai-for-business-automation",
-      "date": "2026-12-22"
-    },
-    {
-      "id": "auto-art-a3b32b77",
-      "type": "article",
-      "title": "Speeding Up I/O-Bound Python: From Sequential Loops to Production-Ready Asyncio",
-      "desc": "[Skills] From KDnuggets",
-      "url": "https://www.kdnuggets.com/speeding-up-i-o-bound-python-from-sequential-loops-to-production-ready-asyncio",
-      "date": "2026-12-22"
     },
     {
       "id": "auto-art-8d761964",
@@ -89,6 +57,14 @@
       "date": "2026-12-16"
     },
     {
+      "id": "auto-art-9e2004b8",
+      "type": "article",
+      "title": "NCERT Data Analyst Recruitment 2026: Walk-in",
+      "desc": "[Job Market] From FreeJobAlert.Com",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOc2tHbGpFS2hvOVlidWRRNGF1QS1FbVoweUtCN0pKY1NkUTgybUh0Yjg1aF94ZXltNDkwSWQ2TjVuWi1VS3pKbllYT2RMOHZzOEo3RkYxSUFkQ0lUZDJocDhZZ1NGejM5eGYtWWFVVzVjejNabFFsTDF3aW9qaFU4bElnOHhKZWUz?oc=5",
+      "date": "2026-12-14"
+    },
+    {
       "id": "auto-art-f40bbd98",
       "type": "article",
       "title": "7 Reasons Big Tech Is Buying AI Agent Security Startups",
@@ -111,14 +87,6 @@
       "desc": "[AI] From Analytics Vidhya",
       "url": "https://www.analyticsvidhya.com/blog/2026/12/ai-research-papers-shaped-modern-ai/",
       "date": "2026-12-09"
-    },
-    {
-      "id": "auto-art-8be0ace7",
-      "type": "article",
-      "title": "NCERT Data Analyst Recruitment 2026: Walk-in",
-      "desc": "[Job Market] From FreeJobAlert.Com",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPc29uY0Vpc1ZtdlVuU1lIVGhoUDVrTUxpeUc3LWMtc2ZqRVVGX1FJLWRlRURuYlFpalRpZkVSRFNCMWdIWURWdlAxZGNFWWZoWXJuWG1TUFB2bDE5b1F1Y1FNcVNPVktxVmpNTS1aVGxlczFPRVVOWlBVYWhKSGU5OFo2NkxONXZz?oc=5",
-      "date": "2026-12-07"
     },
     {
       "id": "py1",
