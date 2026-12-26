@@ -1,11 +1,35 @@
 {
   "posts": [
     {
+      "id": "auto-art-8d669bc2",
+      "type": "article",
+      "title": "4 Design Choices Behind Our Claude Code Agent That Edits YouTube Shorts",
+      "desc": "[AI] From Towards Data Science",
+      "url": "https://towardsdatascience.com/4-design-choices-behind-our-claude-code-agent-that-edits-youtube-shorts/",
+      "date": "2026-12-25"
+    },
+    {
+      "id": "auto-art-7d54290e",
+      "type": "article",
+      "title": "The Team Behind n8n Just Released an Open-Source AI Agent With Its Own Computer",
+      "desc": "[AI] From KDnuggets",
+      "url": "https://www.kdnuggets.com/the-team-behind-n8n-just-released-an-open-source-ai-agent-with-its-own-computer",
+      "date": "2026-12-23"
+    },
+    {
       "id": "auto-art-f185bbc2",
       "type": "article",
       "title": "How to Share Claude Dashboards With Row-Level Security on Google Cloud",
       "desc": "[AI] From Towards Data Science",
       "url": "https://towardsdatascience.com/how-to-share-claude-dashboards-with-row-level-security-on-google-cloud/",
+      "date": "2026-12-23"
+    },
+    {
+      "id": "auto-art-beed1e6e",
+      "type": "article",
+      "title": "Top 6 Python Libraries for Structured LLM Outputs",
+      "desc": "[AI] From KDnuggets",
+      "url": "https://www.kdnuggets.com/top-6-python-libraries-for-structured-llm-outputs",
       "date": "2026-12-23"
     },
     {
@@ -17,20 +41,28 @@
       "date": "2026-12-23"
     },
     {
+      "id": "auto-art-3aa320ef",
+      "type": "article",
+      "title": "AI for Business Automation: How to Build and Run a Company With AI Agents, Tools, and Real Examples",
+      "desc": "[AI] From KDnuggets",
+      "url": "https://www.kdnuggets.com/abacus-ai-for-business-automation",
+      "date": "2026-12-22"
+    },
+    {
+      "id": "auto-art-a3b32b77",
+      "type": "article",
+      "title": "Speeding Up I/O-Bound Python: From Sequential Loops to Production-Ready Asyncio",
+      "desc": "[Skills] From KDnuggets",
+      "url": "https://www.kdnuggets.com/speeding-up-i-o-bound-python-from-sequential-loops-to-production-ready-asyncio",
+      "date": "2026-12-22"
+    },
+    {
       "id": "auto-art-8d761964",
       "type": "article",
       "title": "How to Pause a LangGraph Agent for Human Approval and Resume It After a Shutdown",
       "desc": "[AI] From Towards Data Science",
       "url": "https://towardsdatascience.com/how-to-pause-a-langgraph-agent-for-human-approval-and-resume-it-after-a-shutdown/",
       "date": "2026-12-22"
-    },
-    {
-      "id": "auto-art-16727357",
-      "type": "article",
-      "title": "Turn the SDLC Into a Loop for Agents That Build and Become Software",
-      "desc": "[AI] From Towards Data Science",
-      "url": "https://towardsdatascience.com/turn-the-sdlc-into-a-loop-for-agents-that-build-and-become-software/",
-      "date": "2026-12-21"
     },
     {
       "id": "auto-art-3a021988",
@@ -79,14 +111,6 @@
       "desc": "[AI] From Analytics Vidhya",
       "url": "https://www.analyticsvidhya.com/blog/2026/12/free-agentic-ai-courses/",
       "date": "2026-12-11"
-    },
-    {
-      "id": "auto-art-82227f40",
-      "type": "article",
-      "title": "10 AI Research Papers That Shaped Modern AI",
-      "desc": "[AI] From Analytics Vidhya",
-      "url": "https://www.analyticsvidhya.com/blog/2026/12/ai-research-papers-shaped-modern-ai/",
-      "date": "2026-12-09"
     },
     {
       "id": "py1",
