@@ -1,6 +1,30 @@
 {
   "posts": [
     {
+      "id": "auto-art-38cdd807",
+      "type": "article",
+      "title": "Centre for Civil Society Is Hiring a Data Analyst in India: 2027 Full-Time Research Opportunity in New Delhi",
+      "desc": "[Job Market] From Global South Opportunities",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1wS1pCcHBtWWROcHR5bU1wemltMUZGaExMSnNqSEZ5ejkwMlpxU3dMZk9NbHpOaHk5Z0g1dWN5THZhUGpuUS1aWnBrcURmOGRfQjZXWkZCanM5UWxKSmtCVEQwcTNnWWNJM3hkQjhMQQ?oc=5",
+      "date": "2026-12-31"
+    },
+    {
+      "id": "auto-art-8fa78c3d",
+      "type": "article",
+      "title": "LLM-Written Prolog Knowledge Bases Beat RAG, 0.968 F1 to 0.861",
+      "desc": "[AI] From Towards Data Science",
+      "url": "https://towardsdatascience.com/llm-written-prolog-knowledge-bases-beat-rag-0968-f1-to-0861/",
+      "date": "2026-12-30"
+    },
+    {
+      "id": "auto-art-58b39c48",
+      "type": "article",
+      "title": "The Prompt Engineering Toolkit Every Data Scientist Needs in 2026",
+      "desc": "[Skills] From KDnuggets",
+      "url": "https://www.kdnuggets.com/the-prompt-engineering-toolkit-every-data-scientist-needs-in-2026",
+      "date": "2026-12-30"
+    },
+    {
       "id": "auto-art-aacfcd53",
       "type": "article",
       "title": "Estimating the True Quality of Your AI Application With an Imperfect LLM Judge",
@@ -17,12 +41,28 @@
       "date": "2026-12-28"
     },
     {
+      "id": "auto-art-4fdc990f",
+      "type": "article",
+      "title": "5 Open-Source Tools to Debug and Monitor AI Agents",
+      "desc": "[AI] From KDnuggets",
+      "url": "https://www.kdnuggets.com/5-open-source-tools-to-debug-and-monitor-ai-agents",
+      "date": "2026-12-28"
+    },
+    {
       "id": "auto-art-b16731f5",
       "type": "article",
       "title": "Pune Tech Hiring Surge: How Data Science & Data Analyst Courses Are Shaping IT Careers in 2026",
       "desc": "[Job Market] From Pune City Live",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMFJOWkNNcVN6R2JNWlVzU0JmM3BHekNjdHlJYjRDc3huMDIwT3hlNWVvSmk1TFRFanZicmhiWmZIaUd2ZU00UzNVQVpQcW9EMDZZTlQ2ZEg3YjJLQ3pvclZrbWFnWTJ3SzA5UXFkaWFyOThSTVY0cXQ3MVZxMzN2bWVkMEZyR0NUWURNNHUtTWMtOFM5OV8tU3lVUlRHWVZvRThMOVh3NHFLMUZLSWl2emYzNHBad3RpdURENkVzU0xJZ0ZjLTkyQg?oc=5",
       "date": "2026-12-27"
+    },
+    {
+      "id": "auto-art-d048d4b1",
+      "type": "article",
+      "title": "12 New Python Libraries You Need to Try in 2027",
+      "desc": "[Skills] From KDnuggets",
+      "url": "https://www.kdnuggets.com/12-new-python-libraries-you-need-to-try-in-2027",
+      "date": "2026-12-26"
     },
     {
       "id": "auto-art-aeaba11a",
@@ -33,12 +73,12 @@
       "date": "2026-12-26"
     },
     {
-      "id": "auto-art-8d669bc2",
+      "id": "auto-art-7d54290e",
       "type": "article",
-      "title": "4 Design Choices Behind Our Claude Code Agent That Edits YouTube Shorts",
-      "desc": "[AI] From Towards Data Science",
-      "url": "https://towardsdatascience.com/4-design-choices-behind-our-claude-code-agent-that-edits-youtube-shorts/",
-      "date": "2026-12-25"
+      "title": "The Team Behind n8n Just Released an Open-Source AI Agent With Its Own Computer",
+      "desc": "[AI] From KDnuggets",
+      "url": "https://www.kdnuggets.com/the-team-behind-n8n-just-released-an-open-source-ai-agent-with-its-own-computer",
+      "date": "2026-12-23"
     },
     {
       "id": "auto-art-5e925e05",
