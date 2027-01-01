@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "auto-art-b7f7ac84",
+      "type": "article",
+      "title": "Claude Code, AI Engineering, and Python: The 10 Most-Read KDnuggets Articles of 2026",
+      "desc": "[AI] From KDnuggets",
+      "url": "https://www.kdnuggets.com/claude-code-ai-engineering-and-python-the-10-most-read-kdnuggets-articles-of-2026",
+      "date": "2026-12-31"
+    },
+    {
+      "id": "auto-art-dca112f6",
+      "type": "article",
+      "title": "Train a 291M Science LLM From Scratch on a Laptop and $30 of GPUs",
+      "desc": "[AI] From Towards Data Science",
+      "url": "https://towardsdatascience.com/train-a-291m-science-llm-from-scratch-on-a-laptop-and-30-of-gpus/",
+      "date": "2026-12-31"
+    },
+    {
       "id": "auto-art-38cdd807",
       "type": "article",
       "title": "Centre for Civil Society Is Hiring a Data Analyst in India: 2027 Full-Time Research Opportunity in New Delhi",
@@ -63,22 +79,6 @@
       "desc": "[Skills] From KDnuggets",
       "url": "https://www.kdnuggets.com/12-new-python-libraries-you-need-to-try-in-2027",
       "date": "2026-12-26"
-    },
-    {
-      "id": "auto-art-aeaba11a",
-      "type": "article",
-      "title": "Teaching Claude My Dashboard Style With One Reusable Skill",
-      "desc": "[AI] From Towards Data Science",
-      "url": "https://towardsdatascience.com/teaching-claude-my-dashboard-style-with-one-reusable-skill/",
-      "date": "2026-12-26"
-    },
-    {
-      "id": "auto-art-7d54290e",
-      "type": "article",
-      "title": "The Team Behind n8n Just Released an Open-Source AI Agent With Its Own Computer",
-      "desc": "[AI] From KDnuggets",
-      "url": "https://www.kdnuggets.com/the-team-behind-n8n-just-released-an-open-source-ai-agent-with-its-own-computer",
-      "date": "2026-12-23"
     },
     {
       "id": "auto-art-5e925e05",
