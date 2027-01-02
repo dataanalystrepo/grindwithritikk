@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "auto-art-85b8c4f3",
+      "type": "article",
+      "title": "10 Popular Frontier AI Models of 2026 and Their Real-World Usage",
+      "desc": "[AI] From Analytics Vidhya",
+      "url": "https://www.analyticsvidhya.com/blog/2027/01/popular-frontier-ai-models-2026/",
+      "date": "2027-01-01"
+    },
+    {
+      "id": "auto-art-177e6702",
+      "type": "article",
+      "title": "3 Claude Skills Every Data Scientist Needs in 2027",
+      "desc": "[AI] From Towards Data Science",
+      "url": "https://towardsdatascience.com/3-claude-skills-every-data-scientist-needs-in-2027/",
+      "date": "2027-01-01"
+    },
+    {
       "id": "auto-art-b7f7ac84",
       "type": "article",
       "title": "Claude Code, AI Engineering, and Python: The 10 Most-Read KDnuggets Articles of 2026",
@@ -49,14 +65,6 @@
       "date": "2026-12-29"
     },
     {
-      "id": "auto-art-3b4a2470",
-      "type": "article",
-      "title": "Extraction Models vs. Cheap LLMs: What You Get for the Lower Price",
-      "desc": "[AI] From Towards Data Science",
-      "url": "https://towardsdatascience.com/extraction-models-vs-cheap-llms-what-you-get-for-the-lower-price/",
-      "date": "2026-12-28"
-    },
-    {
       "id": "auto-art-4fdc990f",
       "type": "article",
       "title": "5 Open-Source Tools to Debug and Monitor AI Agents",
@@ -79,6 +87,14 @@
       "desc": "[Skills] From KDnuggets",
       "url": "https://www.kdnuggets.com/12-new-python-libraries-you-need-to-try-in-2027",
       "date": "2026-12-26"
+    },
+    {
+      "id": "auto-art-3a021988",
+      "type": "article",
+      "title": "Introducing AI SQL Analysis in Oracle Enterprise Manager 24ai",
+      "desc": "[AI] From Oracle Blogs",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcGRFU0phLVhWLUxaT1I5Nm5SVlE1TE1ldEYxTWRqQ2xUdE1Vdmd5RnNhTFE0WF9YY1Y4Ujd2ZjY3TmlYdDhaMFhNemFQYndXQUQ3TXg0Ujl3Q0cyMHd3RmdnNWVGMU51OUZ4RnBtTEZJLWE3UkVVUzR2SThqUzMzV2hYNUN0NTVoMW01amF2Mzk1eXJUSHdwYm1RMEw4a1lIUmc?oc=5",
+      "date": "2026-12-19"
     },
     {
       "id": "auto-art-5e925e05",
